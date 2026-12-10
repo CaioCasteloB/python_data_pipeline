@@ -1,0 +1,830 @@
+id_pedido,id_cliente,data_pedido,produto,categoria,quantidade,preco_unitario,status,nome_cliente,email,cpf,cidade,uf,motivo
+4,1268,2025-12-18,Liquidificador,Eletrodomésticos,,159.64,pendente,Theo Marques,antonella82@example.org,293.452.346-24,Mendes,CE,quantidade: valor não positivo
+20,2208,2025-02-04,Monitor,Informática,3,990.83,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+23,2132,2025-09-28,Mouse,Informática,5,"R$ 80,91",pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+39,1580,2025-11-08,Monitor,Informática,0,996.27,aprovado,Sra. Maria Laura Cavalcanti,fmendes@example.net,939.981.540-43,Melo de Gomes,es,quantidade: valor não positivo
+46,1893,27/04/2025,Liquidificador,Eletrodomésticos,1,174.90,aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+58,1208,2025-02-18,Mesa,Móveis,0,886.88, APROVADO ,José Gomes,gabriela89@example.com,257.205.466-34,Siqueira de Goiás,rj,quantidade: valor não positivo
+63,1555,2025-01-27,Carregador,Telefonia,,90.10,pendente,  MARIA FERNANDA GARCIA ,marquesgabriela@example.net,647.972.700-20,Silveira da Praia,PB,quantidade: valor não positivo
+77,2094,2025-12-27,Livro,Livros,1,62.15,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+81,2444,2025-02-13,Carregador,Telefonia,5,85.11,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+84,2402,2025-07-22,Geladeira,Eletrodomésticos,1,3953.45,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+85,238,2025-07-10,Carregador,Telefonia,,89.43,aprovado,Bárbara Cirino,joao-vitor05@example.com,989.271.176-97,Pereira Verde,PA,quantidade: valor não positivo
+86,1352,2025-10-20,Livro,Livros,1,66.81,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+137,917,2025-11-23,Sofá,Móveis,2,2475.82,aprovado,Benício Teixeira,noliveiraexample.com,553.623.654-79,Moraes,pr,email: e-mail inválido
+140,1289,2025-01-16,Smartphone,Telefonia,-1,2275.16,aprovado,Srta. Manuela Cavalcante,avieira@example.org,775.532.089-81,Costa,CE,quantidade: valor não positivo
+144,1954,17/07/2025,Carregador,Telefonia,,95.60,aprovado,Maria Liz Andrade,siqueiraeduardo@example.org,860.706.090-26,Peixoto,TO,quantidade: valor não positivo
+186,513,2025-10-21,Sofá,Móveis,-1,2407.50,aprovado,Luara Brito,alice21@example.com,829.979.612-11,Alves,GO,quantidade: valor não positivo
+188,2337,2025-06-14,Box de livros,Livros,3,"R$ 175,77",cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+193,315,2025-03-13,Mesa,Móveis,5,854.69,pendente,João Lucas Ribeiro,bryansilveiraexample.com,320.986.838-71,da Costa,SE,email: e-mail inválido
+205,585,2025-07-27,Notebook,Informática,4,2996.70,aprovado,Sr. Arthur Gabriel Souza,dpiresexample.org,071.354.368-06,Machado do Oeste,CE,email: e-mail inválido
+212,94,2025-11-20,Sofá,Móveis,0,2739.98,aprovado,Helena Teixeira,enricomoura@example.com,918.925.184-90,Silva,PE,quantidade: valor não positivo
+224,1982,2025-06-17,Sofá,Móveis,3,2485.39,aprovado,Maysa Azevedo,theo75example.net,882.416.034-44,da Mota,MS,email: e-mail inválido
+242,2296,2025-01-02,Mesa,Móveis,5,773.55,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+253,2329,13/05/2025,Smartphone,Telefonia,4,2252.81,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+264,2287,23/06/2025,Fone de ouvido,Telefonia,2,"R$ 273,15",aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+276,1719,2025-02-09,Monitor,Informática,0,1176.94,aprovado,Srta. Alice da Cruz,rodriguesliz@example.net,599.651.660-80,Brito,RR,quantidade: valor não positivo
+280,154,2025-04-10,Monitor,Informática,,1156.51,aprovado,Stephany Viana,acamargo@example.org,799.512.534-82,Rezende do Amparo,BA,quantidade: valor não positivo
+294,2262,2025-07-08,Notebook,Informática,0,"R$ 3.497,57",pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida; quantidade: valor não positivo
+310,2266,2025-12-24,Monitor,Informática,4,1153.26,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+311,2128,2025-10-28,Teclado,Informática,,129.51,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida; quantidade: valor não positivo
+336,1968,2025-10-08,Carregador,Telefonia,2,90.22,aprovado,Daniela Moura,isabellycasa-grandeexample.net,833.734.285-48,Brito de Fonseca,RN,email: e-mail inválido
+340,460,2025-04-05,Mouse,Informática,2,77.18,aprovado,Sra. Joana Ribeiro,da-motaenzoexample.org,819.112.108-58,Gonçalves,RS,email: e-mail inválido
+373,2469,2025-10-07,Box de livros,Livros,1,218.23,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+386,315,2025-03-17,Mouse,Informática,1,78.85,aprovado,João Lucas Ribeiro,bryansilveiraexample.com,320.986.838-71,da Costa,SE,email: e-mail inválido
+408,160,2025-06-08,Mesa,Móveis,0,946.40,aprovado,Maria Fernanda Novais,ana-cecilia17@example.org,827.821.788-22,Ribeiro Alegre,MT,quantidade: valor não positivo
+415,826,2025-04-20,Sofá,Móveis,2,2261.33,aprovado,Srta. Maya Lopes,rlimaexample.org,920.089.228-04,Brito das Flores,AP,email: e-mail inválido
+449,1893,2025-11-05,Cadeira,Móveis,2,405.45,aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+459,1362,31/08/2025,Teclado,Informática,1,155.88, PENDENTE ,Lavínia Siqueira,noahcostelaexample.org,390.965.126-77,Moraes,SE,email: e-mail inválido
+469,832,2025-05-31,Cadeira,Móveis,4,517.26,aprovado,Carolina Abreu,josefonsecaexample.com,070.398.494-29,Carvalho,TO,email: e-mail inválido
+474,485,2025-12-04,Fone de ouvido,Telefonia,5,"R$ 225,75",pendente,Sra. Catarina Câmara,ana-juliapiresexample.com,610.610.248-14,Gonçalves de Araújo,SC,email: e-mail inválido
+491,416,2025-10-27,Geladeira,Eletrodomésticos,3,3647.88,aprovado,Dra. Yasmin Novaes,lmendesexample.org,761.529.637-45,Santos dos Dourados,GO,email: e-mail inválido
+515,1276,2025-06-22,Mesa,Móveis,-1,825.88,aprovado,  MATHIAS BRITO ,barbosamaria-clara@example.com,874.035.654-01,Sampaio da Serra,RN,quantidade: valor não positivo
+516,284,2025-09-03,Sofá,Móveis,4,2250.00,pendente,Beatriz Machado,fda-costaexample.net,423.290.614-20,Marques,SP,email: e-mail inválido
+546,1242,2025-02-13,Fone de ouvido,Telefonia,1,240.49,aprovado,Sra. Catarina Freitas,mfernandesexample.net,621.227.514-95,Almeida Alegre,MS,email: e-mail inválido
+547,1347,2025-07-30,Cadeira,Móveis,4,494.33,aprovado,Rhavi Vasconcelos,cunharavi-luccaexample.com,365.169.231-08,Ramos de Marques,ES,email: e-mail inválido
+582,1271,2025-10-18,Mesa,Móveis,5,1011.22,aprovado,Sabrina Caldeira,juliana92example.org,780.492.833-56,Martins de Campos,SC,email: e-mail inválido
+586,274,2025-05-17,Box de livros,Livros,-1,183.50,aprovado,  LUIZ HENRIQUE MENDONÇA ,piresluna@example.net,092.376.498-43,Andrade,DF,quantidade: valor não positivo
+621,1024,15/06/2025,Micro-ondas,Eletrodomésticos,,595.11,aprovado,Eduarda Mendonça,novaisleandro@example.com,720.795.832-39,Pastor da Mata,RR,quantidade: valor não positivo
+642,2058,2025-08-19,Cadeira,Móveis,1,464.15,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+681,264,2025-06-23,Cadeira,Móveis,,393.88,aprovado,Dra. Ana Vitória Rodrigues,caue58@example.org,533.921.653-52,Araújo do Amparo,PR,quantidade: valor não positivo
+719,1364,2025-09-28,Liquidificador,Eletrodomésticos,,"R$ 173,50",pendente,Yan da Rocha,yasminmelo@example.com,616.486.317-11,Fogaça Alegre,TO,quantidade: valor não positivo
+720,907,2025-04-22,Geladeira,Eletrodomésticos,-1,4069.68,pendente,Emanuelly Nunes,omacedo@example.net,373.493.375-74,Cunha,PR,quantidade: valor não positivo
+722,1234,2025-07-06,Sofá,Móveis,,2575.79,aprovado,Ana Julia Cunha,aduarte@example.org,232.625.577-14,Caldeira,AL,quantidade: valor não positivo
+726,1418,2025-04-22,Smartphone,Telefonia,-1,2148.23,aprovado,Gustavo Henrique Cirino,diegosales@example.org,346.064.162-20,Pacheco Verde,MA,quantidade: valor não positivo
+746,1914,2025-01-31,Mesa,Móveis,,"R$ 962,22", APROVADO ,Maria Helena Dias,alexiabrito@example.net,600.008.410-21,da Cruz de Goiás,MT,quantidade: valor não positivo
+759,140,2025-04-06,Mesa,Móveis,-1,878.68,pendente,Davi Albuquerque,vasconcelospedro-miguel@example.org,665.280.094-22,Borges,DF,quantidade: valor não positivo
+765,1728,18/06/2025,Liquidificador,Eletrodomésticos,5,167.39,cancelado,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+788,627,2025-11-28,Livro,Livros,3,51.24,aprovado,Dra. Natália Ribeiro,fariasbenicioexample.org,039.306.638-05,Jesus Alegre,RN,email: e-mail inválido
+804,1893,2025-02-26,Smartphone,Telefonia,3,2515.50,aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+809,503,2025-02-16,Notebook,Informática,1,3057.19,aprovado,Luna da Luz,liviamartinsexample.org,948.209.263-57,Macedo,PB,email: e-mail inválido
+837,585,2025-07-29,Teclado,Informática,2,137.36, APROVADO ,Sr. Arthur Gabriel Souza,dpiresexample.org,071.354.368-06,Machado do Oeste,CE,email: e-mail inválido
+863,585,2025-11-16,Carregador,Telefonia,2,98.48,pendente,Sr. Arthur Gabriel Souza,dpiresexample.org,071.354.368-06,Machado do Oeste,CE,email: e-mail inválido
+898,1052,2025-03-20,Mesa,Móveis,3,914.79,aprovado,Davi Miguel Souza,vbarbosaexample.net,454.234.383-90,Gonçalves,MA,email: e-mail inválido
+950,1029,2025-09-20,Notebook,Informática,3,3280.57,pendente,Emanuella Rezende,ana-clara85example.org,569.916.604-18,Lima,RO,email: e-mail inválido
+954,339,2025-05-22,Fone de ouvido,Telefonia,-1,"R$ 234,31",aprovado,Beatriz Vieira,tmonteiro@example.org,326.185.831-16,Campos,df,quantidade: valor não positivo
+970,966,2025-11-10,Fone de ouvido,Telefonia,,"R$ 279,23",aprovado,Dr. Antony da Paz,ccamargo@example.org,040.055.407-08,Costa,PB,quantidade: valor não positivo
+1018,1153,2025-04-17,Sofá,Móveis,-1,2704.70,pendente,Daniela Sales,nunesvitor-hugo@example.com,470.166.878-80,Costa do Sul,AP,quantidade: valor não positivo
+1052,868,2025-01-11,Teclado,Informática,,157.60,aprovado,Henry Macedo,imachado@example.net,410.208.963-29,Macedo,PA,quantidade: valor não positivo
+1060,2439,2025-01-13,Sofá,Móveis,2,"R$ 2.448,41",aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+1078,96,10/04/2025,Mouse,Informática,0,"R$ 72,00",cancelado,Ravy Andrade,julia22@example.net,938.936.656-92,Campos da Serra,SC,quantidade: valor não positivo
+1080,1450,2025-11-01,Cadeira,Móveis,0,485.40,aprovado,Ana Novaes,lucasguerra@example.com,447.149.852-56,Marques de Minas,RJ,quantidade: valor não positivo
+1081,917,11/02/2025,Liquidificador,Eletrodomésticos,4,154.11,aprovado,Benício Teixeira,noliveiraexample.com,553.623.654-79,Moraes,pr,email: e-mail inválido
+1090,1164,2025-10-18,Fone de ouvido,Telefonia,4,253.38,aprovado,Lavínia Carvalho,jose-miguel78example.com,040.087.216-14,Cunha de Rocha,DF,email: e-mail inválido
+1094,213,2025-01-06,Mesa,Móveis,2,845.33, APROVADO ,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+1107,210,2025-06-14,Cadeira,Móveis,1,409.72,pendente,Pedro Garcia,joao-vitorsousaexample.org,498.577.355-76,Brito da Serra,PR,email: e-mail inválido
+1110,1271,2025-10-23,Mouse,Informática,5,89.99,pendente,Sabrina Caldeira,juliana92example.org,780.492.833-56,Martins de Campos,SC,email: e-mail inválido
+1122,175,2025-03-15,Teclado,Informática,5,130.39,aprovado,Olívia Silva,marcela11example.net,892.570.117-04,Caldeira Paulista,ES,email: e-mail inválido
+1146,2454,2025-12-23,Livro,Livros,3,51.81,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+1165,798,2025-09-19,Teclado,Informática,3,"R$ 170,45",cancelado,Rael Fogaça,lunnamontenegroexample.com,005.436.811-14,da Rosa,PB,email: e-mail inválido
+1174,1545,2025-09-22,Sofá,Móveis,4,2501.58,aprovado,Ana Julia Vasconcelos,jose-miguel33example.net,975.974.016-80,Ferreira dos Dourados,AM,email: e-mail inválido
+1177,1347,2025-03-02,Box de livros,Livros,2,216.34, APROVADO ,Rhavi Vasconcelos,cunharavi-luccaexample.com,365.169.231-08,Ramos de Marques,ES,email: e-mail inválido
+1228,1024,2025-12-17,Geladeira,Eletrodomésticos,,3423.60,aprovado,Eduarda Mendonça,novaisleandro@example.com,720.795.832-39,Pastor da Mata,RR,quantidade: valor não positivo
+1247,839,2025-09-30,Notebook,Informática,-1,3915.68,aprovado,Letícia Guerra,valentinaaragao@example.com,973.430.915-30,Peixoto,MT,quantidade: valor não positivo
+1277,1690,2025-02-17,Notebook,Informática,4,3818.91,pendente,Pedro Lucas Barros,antony11example.org,900.971.919-73,Vieira do Galho,MT,email: e-mail inválido
+1320,1728,2025-06-26,Mouse,Informática,5,75.49,aprovado,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+1323,1878,2025-06-09,Mesa,Móveis,0,906.53,pendente,Daniel Freitas,nazevedo@example.net,083.568.399-04,Vargas,RN,quantidade: valor não positivo
+1365,1287,29/06/2025,Teclado,Informática,5,162.08,aprovado,Antonella Guerra,duarteraviexample.net,759.776.218-68,Santos,RO,email: e-mail inválido
+1383,1903,2025-06-15,Mesa,Móveis,0,"R$ 859,90",aprovado,Helena Mendonça,vitor84@example.com,649.962.869-70,Santos,MT,quantidade: valor não positivo
+1406,392,2025-10-01,Box de livros,Livros,4,215.30,aprovado,  RAFAELA BARBOSA ,joao-gabriel73example.org,734.437.339-48,Jesus,DF,email: e-mail inválido
+1420,502,2025-10-16,Monitor,Informática,3,1066.60,cancelado,Joana Castro,vmartinsexample.org,902.533.636-16,Campos,BA,email: e-mail inválido
+1428,740,05/01/2025,Box de livros,Livros,-1,184.32,aprovado,  GUSTAVO HENRIQUE MOURA ,amanda01@example.org,973.289.754-66,da Conceição,MA,quantidade: valor não positivo
+1459,787,2025-03-24,Notebook,Informática,-1,3250.85,aprovado,  LUIGI DIAS ,liam03@example.net,003.995.744-68,Pinto de Minas,RR,quantidade: valor não positivo
+1484,2353,2025-05-10,Notebook,Informática,1,3507.78,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+1499,834,2025-09-10,Geladeira,Eletrodomésticos,1,3894.42,pendente,Bento Viana,dante11example.net,881.801.087-59,Vieira,MS,email: e-mail inválido
+1507,1317,2025-12-12,Notebook,Informática,0,3758.95,aprovado,Antony Oliveira,santosdaniel@example.com,863.448.736-98,Silva,MA,quantidade: valor não positivo
+1508,175,2025-03-18,Notebook,Informática,5,3648.39,aprovado,Olívia Silva,marcela11example.net,892.570.117-04,Caldeira Paulista,ES,email: e-mail inválido
+1514,2306,2025-04-30,Cadeira,Móveis,3,"R$ 397,21",pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+1528,1545,31/07/2025,Cadeira,Móveis,1,"R$ 408,62",aprovado,Ana Julia Vasconcelos,jose-miguel33example.net,975.974.016-80,Ferreira dos Dourados,AM,email: e-mail inválido
+1534,2108,2025-02-11,Sofá,Móveis,3,2153.20,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+1546,1231,2025-11-22,Fone de ouvido,Telefonia,0,229.72,aprovado,Ryan Fernandes,caleb24@example.org,475.881.983-11,Nascimento,SE,quantidade: valor não positivo
+1548,1893,2025-02-27,Fone de ouvido,Telefonia,4,"R$ 233,10",aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+1568,1954,2025-07-22,Smartphone,Telefonia,-1,"R$ 2.116,18",aprovado,Maria Liz Andrade,siqueiraeduardo@example.org,860.706.090-26,Peixoto,TO,quantidade: valor não positivo
+1573,185,2025-10-07,Liquidificador,Eletrodomésticos,2,175.76,aprovado,Evelyn Duarte,britolucas-gabrielexample.net,262.682.887-42,Ramos de Minas,PI,email: e-mail inválido
+1577,1690,2025-12-20,Liquidificador,Eletrodomésticos,3,191.60,pendente,Pedro Lucas Barros,antony11example.org,900.971.919-73,Vieira do Galho,MT,email: e-mail inválido
+1604,1645,2025-07-05,Liquidificador,Eletrodomésticos,-1,169.78,aprovado,Kamilly Fogaça,tcavalcante@example.net,103.462.260-90,da Paz,GO,quantidade: valor não positivo
+1608,1893,2025-03-10,Teclado,Informática,5,139.01,aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+1615,1961,2025-04-29,Fone de ouvido,Telefonia,0,216.16,aprovado,Maria Júlia Silveira,maria-luisa28@example.org,504.860.055-00,Cavalcanti do Galho,RO,quantidade: valor não positivo
+1629,365,2025-10-24,Geladeira,Eletrodomésticos,,3905.50,aprovado,Sr. Cauê Caldeira,peixotodavi-luiz@example.net,624.742.703-45,Moraes da Praia,SE,quantidade: valor não positivo
+1656,678,2025-10-17,Livro,Livros,3,68.33,aprovado,Joaquim Viana,duarteluigiexample.com,831.482.637-58,da Cruz de Marques,PE,email: e-mail inválido
+1669,2294,2025-02-11,Cadeira,Móveis,3,"R$ 409,91",pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+1702,246,2025-12-30,Mouse,Informática,,74.81,aprovado,Rafael Souza,brayan14@example.com,452.162.556-80,Caldeira,MS,quantidade: valor não positivo
+1707,2483,2025-02-24,Notebook,Informática,1,3992.09,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+1716,859,2025-01-01,Mouse,Informática,0,86.31,aprovado,Esther Silva,laraferreira@example.org,118.348.092-07,Rios Grande,MA,quantidade: valor não positivo
+1720,2246,2025-11-21,Micro-ondas,Eletrodomésticos,0,624.59,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida; quantidade: valor não positivo
+1728,1271,2025-09-14,Carregador,Telefonia,2,81.80,aprovado,Sabrina Caldeira,juliana92example.org,780.492.833-56,Martins de Campos,SC,email: e-mail inválido
+1748,485,2025-10-25,Sofá,Móveis,1,2497.62,aprovado,Sra. Catarina Câmara,ana-juliapiresexample.com,610.610.248-14,Gonçalves de Araújo,SC,email: e-mail inválido
+1758,1757,2025-11-09,Notebook,Informática,-1,3924.37,aprovado,Ryan da Cunha,ycassiano@example.org,279.962.632-72,Cassiano da Prata,PI,quantidade: valor não positivo
+1763,284,2025-10-27,Livro,Livros,1,66.81,aprovado,Beatriz Machado,fda-costaexample.net,423.290.614-20,Marques,SP,email: e-mail inválido
+1789,853,2025-07-13,Liquidificador,Eletrodomésticos,0,204.71,aprovado,Benjamim Ribeiro,moraesjoao-guilherme@example.org,012.219.919-73,da Cunha,SC,quantidade: valor não positivo
+1870,174,2025-10-12,Notebook,Informática,5,"R$ 3.723,89",aprovado,Dra. Allana Caldeira,cjesusexample.net,968.564.388-18,Farias de Novais,PI,email: e-mail inválido
+1892,485,2025-03-08,Livro,Livros,5,67.37,aprovado,Sra. Catarina Câmara,ana-juliapiresexample.com,610.610.248-14,Gonçalves de Araújo,SC,email: e-mail inválido
+1893,1692,2025-12-17,Micro-ondas,Eletrodomésticos,0,687.04,aprovado,  BERNARDO DA PAZ ,da-motavitor-hugo@example.org,481.754.733-20,Sousa Paulista,GO,quantidade: valor não positivo
+1921,2162,01/10/2025,Fone de ouvido,Telefonia,1,259.71,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+1926,284,2025-01-18,Mesa,Móveis,1,882.33,pendente,Beatriz Machado,fda-costaexample.net,423.290.614-20,Marques,SP,email: e-mail inválido
+1953,213,2025-07-01,Livro,Livros,3,56.80,pendente,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+1960,1893,2025-12-28,Notebook,Informática,2,3248.42,pendente,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+1972,1155,2025-10-29,Carregador,Telefonia,0,95.71,aprovado,Sara Silveira,sampaionoah@example.com,298.850.992-12,Camargo,AC,quantidade: valor não positivo
+2015,175,2025-08-22,Sofá,Móveis,5,2448.12,pendente,Olívia Silva,marcela11example.net,892.570.117-04,Caldeira Paulista,ES,email: e-mail inválido
+2029,1728,2025-12-24,Fone de ouvido,Telefonia,4,218.86,pendente,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+2032,787,2025-06-19,Liquidificador,Eletrodomésticos,,153.51,aprovado,  LUIGI DIAS ,liam03@example.net,003.995.744-68,Pinto de Minas,RR,quantidade: valor não positivo
+2040,2214,2025-10-08,Box de livros,Livros,0,205.14,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida; quantidade: valor não positivo
+2043,1560,27/07/2025,Geladeira,Eletrodomésticos,0,4307.50,aprovado,João Lucas Rios,scarvalho@example.com,546.793.042-78,Peixoto da Praia,PE,quantidade: valor não positivo
+2074,1971,2025-01-14,Mesa,Móveis,2,809.61,aprovado,Ana Júlia Rezende,gcorreiaexample.net,883.515.696-31,da Paz de Rocha,RR,email: e-mail inválido
+2075,1308,2025-08-19,Carregador,Telefonia,4,83.12,pendente,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+2101,1425,2025-11-14,Notebook,Informática,0,3635.94,aprovado,Isabel da Rocha,oliveiratheodoro@example.org,938.143.572-30,Pereira de da Cunha,CE,quantidade: valor não positivo
+2105,392,02/07/2025,Mouse,Informática,4,74.96,aprovado,  RAFAELA BARBOSA ,joao-gabriel73example.org,734.437.339-48,Jesus,DF,email: e-mail inválido
+2113,2469,2025-10-25,Mouse,Informática,1,88.31,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2118,1530,2025-01-31,Sofá,Móveis,,2510.94,cancelado,Gael Henrique Rocha,laura71@example.org,301.446.731-69,Vasconcelos,MT,quantidade: valor não positivo
+2251,1442,2025-07-18,Notebook,Informática,5,3256.32,cancelado,Isaque da Mota,yago37example.com,145.758.185-00,da Cunha da Mata,AL,email: e-mail inválido
+2254,665,12/03/2025,Mesa,Móveis,,863.05,aprovado,Davi Lucas Mendes,wramos@example.net,274.000.816-32,da Mota das Flores,CE,quantidade: valor não positivo
+2256,284,2025-11-21,Geladeira,Eletrodomésticos,4,3642.81,aprovado,Beatriz Machado,fda-costaexample.net,423.290.614-20,Marques,SP,email: e-mail inválido
+2301,1421,2025-05-25,Mouse,Informática,-1,73.59,aprovado,Rebeca Cavalcante,ubarbosa@example.com,649.629.335-07,Alves Alegre,MS,quantidade: valor não positivo
+2332,2320,2025-02-05,Cadeira,Móveis,5,399.30,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2334,1164,2025-01-09,Box de livros,Livros,5,196.37,aprovado,Lavínia Carvalho,jose-miguel78example.com,040.087.216-14,Cunha de Rocha,DF,email: e-mail inválido
+2350,1893,2025-09-18,Box de livros,Livros,3,229.04,aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+2357,2019,2025-12-11,Cadeira,Móveis,4,467.87,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2387,994,2025-05-05,Liquidificador,Eletrodomésticos,-1,157.47,cancelado,Alexia Andrade,miguel32@example.com,932.181.249-05,Nogueira,TO,quantidade: valor não positivo
+2388,2014,15/01/2025,Carregador,Telefonia,3,88.47,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2420,1824,2025-05-15,Teclado,Informática,2,129.24, PENDENTE ,Léo Pimenta,ldiasexample.net,911.759.557-60,Porto do Amparo,PI,email: e-mail inválido
+2425,1343,2025-12-29,Notebook,Informática,,3864.30,pendente,Marcela da Conceição,sampaiocaleb@example.com,600.543.403-90,Andrade das Flores,PR,quantidade: valor não positivo
+2431,2430,2025-05-21,Teclado,Informática,2,139.80,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2444,1672,2025-10-05,Livro,Livros,,59.66,cancelado,Srta. Eloah Gomes,brocha@example.org,418.948.579-92,Cavalcanti,SC,quantidade: valor não positivo
+2457,1891,2025-12-03,Livro,Livros,,56.12,aprovado,  SRA. ZOE VASCONCELOS ,siqueiramaite@example.com,296.999.964-12,Albuquerque Verde,MA,quantidade: valor não positivo
+2480,210,20/04/2025,Mesa,Móveis,2,987.80,pendente,Pedro Garcia,joao-vitorsousaexample.org,498.577.355-76,Brito da Serra,PR,email: e-mail inválido
+2497,1394,2025-06-16,Mesa,Móveis,0,1014.21,aprovado,Sra. Ágatha Moraes,vieiranathan@example.org,348.861.511-16,Teixeira,RR,quantidade: valor não positivo
+2518,1084,2025-06-01,Box de livros,Livros,-1,212.46,pendente,Ravy Rocha,andradeliz@example.com,646.589.570-60,Leão de Monteiro,TO,quantidade: valor não positivo
+2525,1308,2025-09-20,Box de livros,Livros,5,170.48,aprovado,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+2538,1433,12/02/2025,Teclado,Informática,,158.07,pendente,  SRA. ANA LIZ ALVES ,vcaldeira@example.net,580.651.128-62,Fernandes da Prata,MT,quantidade: valor não positivo
+2540,665,2025-11-22,Teclado,Informática,-1,159.92,cancelado,Davi Lucas Mendes,wramos@example.net,274.000.816-32,da Mota das Flores,CE,quantidade: valor não positivo
+2542,1512,2025-04-15,Carregador,Telefonia,0,99.02,aprovado,Dr. Gabriel Cirino,da-cruzjoana@example.net,098.022.980-42,Silveira,MG,quantidade: valor não positivo
+2547,392,2025-10-27,Smartphone,Telefonia,3,2256.65,aprovado,  RAFAELA BARBOSA ,joao-gabriel73example.org,734.437.339-48,Jesus,DF,email: e-mail inválido
+2552,144,2025-10-29,Micro-ondas,Eletrodomésticos,-1,698.70,pendente,Luiza Sousa,benjamin59@example.net,510.060.436-08,Fernandes,BA,quantidade: valor não positivo
+2597,2098,2025-08-24,Cadeira,Móveis,3,501.84, APROVADO ,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2601,271,2025-05-09,Geladeira,Eletrodomésticos,,3489.89,pendente,Maria Julia Farias,da-luzvinicius@example.org,614.172.697-66,Andrade,PB,quantidade: valor não positivo
+2645,108,2025-06-18,Mesa,Móveis,-1,810.00,aprovado,Ágatha Farias,vsa@example.org,590.483.793-34,Alves Paulista,SE,quantidade: valor não positivo
+2651,2344,2025-08-06,Carregador,Telefonia,3,85.01,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2705,1583,2025-06-09,Box de livros,Livros,0,"R$ 220,68",pendente,Isabel Pacheco,leo38@example.net,596.967.465-63,Sousa de Aparecida,AM,quantidade: valor não positivo
+2715,1003,2025-01-26,Notebook,Informática,4,3309.35,aprovado,Apollo Pinto,ccamposexample.org,175.282.170-00,Farias,AC,email: e-mail inválido
+2717,2375,2025-10-05,Cadeira,Móveis,3,491.99,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2735,460,2025-08-11,Mesa,Móveis,1,775.64,cancelado,Sra. Joana Ribeiro,da-motaenzoexample.org,819.112.108-58,Gonçalves,RS,email: e-mail inválido
+2746,1308,09/03/2025,Teclado,Informática,5,"R$ 143,68",pendente,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+2795,1881,2025-03-09,Mesa,Móveis,,890.50, APROVADO ,Davi Lucas Cirino,luigiandrade@example.net,378.077.528-07,da Cruz,PR,quantidade: valor não positivo
+2803,909,2025-11-21,Livro,Livros,-1,58.57,pendente,Melissa Cassiano,npastor@example.net,565.170.244-09,Santos,RN,quantidade: valor não positivo
+2807,2112,2025-08-02,Fone de ouvido,Telefonia,1,220.64,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2813,62,07/09/2025,Notebook,Informática,0,"R$ 3.328,85",aprovado,Nicole Pacheco,machadomarcos-vinicius@example.com,948.890.607-31,Moura de Moreira,RN,quantidade: valor não positivo
+2850,564,2025-01-18,Carregador,Telefonia,-1,86.10,aprovado,Natália Nunes,souzasabrina@example.org,069.529.850-00,Machado,SC,quantidade: valor não positivo
+2865,1360,2025-04-07,Mouse,Informática,0,75.77,aprovado,Dr. Brayan Nascimento,cavalcantiantonella@example.com,942.495.634-72,Teixeira da Praia,RO,quantidade: valor não positivo
+2870,548,2025-10-09,Monitor,Informática,,1199.22,aprovado,Léo da Cunha,rfernandes@example.com,130.365.307-97,Cavalcanti,SP,quantidade: valor não positivo
+2890,2025,2025-05-13,Micro-ondas,Eletrodomésticos,5,794.16,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+2920,1384,2025-03-05,Micro-ondas,Eletrodomésticos,5,737.47,aprovado,Ayla Porto,maria-lizrochaexample.net,071.189.527-96,Fonseca,SP,email: e-mail inválido
+2922,1090,24/08/2025,Cadeira,Móveis,,427.31, APROVADO ,Srta. Stella da Mota,vinicius04@example.com,933.409.112-66,Aragão do Oeste,PE,quantidade: valor não positivo
+2977,1052,2025-05-13,Geladeira,Eletrodomésticos,1,3554.49,aprovado,Davi Miguel Souza,vbarbosaexample.net,454.234.383-90,Gonçalves,MA,email: e-mail inválido
+2980,1732,2025-11-11,Fone de ouvido,Telefonia,-1,"R$ 234,78",aprovado,Srta. Luana Siqueira,pda-paz@example.com,606.115.930-76,Casa Grande,SP,quantidade: valor não positivo
+2987,128,2025-09-08,Notebook,Informática,2,3961.68,aprovado,Davi Miguel Garcia,joao-pedroazevedoexample.net,132.796.428-76,Sá,RJ,email: e-mail inválido
+2992,627,2025-05-05,Livro,Livros,4,53.24,aprovado,Dra. Natália Ribeiro,fariasbenicioexample.org,039.306.638-05,Jesus Alegre,RN,email: e-mail inválido
+3013,1352,2025-01-20,Sofá,Móveis,3,2125.86,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+3017,1404,2025-02-11,Mouse,Informática,0,91.98,pendente,Julia Cassiano,maya20@example.com,858.478.710-07,Melo Paulista,MT,quantidade: valor não positivo
+3040,2271,2025-01-18,Mouse,Informática,5,78.52,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3043,832,2025-10-17,Mesa,Móveis,4,770.21,aprovado,Carolina Abreu,josefonsecaexample.com,070.398.494-29,Carvalho,TO,email: e-mail inválido
+3045,389,2025-02-05,Mouse,Informática,-1,84.17,pendente,Lucas Fernandes,noahnogueira@example.org,763.340.801-48,Costela,RO,quantidade: valor não positivo
+3046,1362,2025-03-24,Sofá,Móveis,3,2867.68,cancelado,Lavínia Siqueira,noahcostelaexample.org,390.965.126-77,Moraes,SE,email: e-mail inválido
+3058,594,2025-11-15,Liquidificador,Eletrodomésticos,0,"R$ 159,43",pendente,Maria Helena Aparecida,pastorgael-henrique@example.net,369.437.378-05,Guerra,AM,quantidade: valor não positivo
+3066,1547,2025-09-06,Geladeira,Eletrodomésticos,2,3647.44,aprovado,Rodrigo Mendes,josue30example.com,181.452.824-54,Machado de Goiás,AP,email: e-mail inválido
+3092,1728,2025-07-13,Mesa,Móveis,2,839.65, APROVADO ,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+3094,2088,28/11/2025,Box de livros,Livros,2,215.11,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3109,1673,16/01/2025,Mesa,Móveis,2,843.40,aprovado,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+3111,1752,27/12/2025,Mouse,Informática,-1,"R$ 74,80",aprovado,Lucas Gabriel Costa,silveiragabrielly@example.org,465.298.289-58,Ferreira do Norte,MA,quantidade: valor não positivo
+3143,2016,06/10/2025,Mouse,Informática,4,"R$ 86,57",aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3144,1544,2025-12-21,Sofá,Móveis,-1,2272.57,aprovado,Beatriz da Costa,anna-liznovaes@example.com,211.158.447-92,Cirino,AL,quantidade: valor não positivo
+3151,1474,2025-01-20,Geladeira,Eletrodomésticos,-1,4061.37,aprovado,  LUCCA VIANA ,ycorreia@example.net,123.490.307-50,Peixoto,AC,quantidade: valor não positivo
+3158,2182,2025-03-12,Micro-ondas,Eletrodomésticos,4,613.78,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3174,1982,2025-02-04,Notebook,Informática,5,3143.35,aprovado,Maysa Azevedo,theo75example.net,882.416.034-44,da Mota,MS,email: e-mail inválido
+3203,185,2025-01-06,Mesa,Móveis,-1,969.24,aprovado,Evelyn Duarte,britolucas-gabrielexample.net,262.682.887-42,Ramos de Minas,PI,email: e-mail inválido; quantidade: valor não positivo
+3211,1390,2025-11-14,Teclado,Informática,0,136.89,pendente,Luna Mendonça,kvieira@example.net,165.679.919-76,da Rocha,BA,quantidade: valor não positivo
+3246,2212,2025-07-06,Fone de ouvido,Telefonia,2,"R$ 230,74",pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3274,2461,2025-10-19,Smartphone,Telefonia,5,2218.85,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3290,1401,2025-01-26,Micro-ondas,Eletrodomésticos,0,763.69,aprovado,Ana Clara Fonseca,heloisa88@example.org,009.751.764-04,Farias do Sul,GO,quantidade: valor não positivo
+3299,195,2025-02-19,Sofá,Móveis,-1,2138.04,cancelado,Théo Ramos,otavio22@example.org,643.164.564-23,Aparecida,MS,quantidade: valor não positivo
+3304,1728,2025-09-21,Carregador,Telefonia,5,"R$ 90,00",aprovado,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+3369,2328,2025-04-15,Notebook,Informática,3,3263.12,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3403,2377,2025-07-05,Smartphone,Telefonia,5,2264.33,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3408,2430,2025-03-12,Fone de ouvido,Telefonia,2,249.21,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3441,1824,2025-01-26,Monitor,Informática,3,1238.75,aprovado,Léo Pimenta,ldiasexample.net,911.759.557-60,Porto do Amparo,PI,email: e-mail inválido
+3460,1279,2025-05-22,Carregador,Telefonia,0,81.00,aprovado,Ian Lopes,orocha@example.com,548.065.078-57,Rios,PR,quantidade: valor não positivo
+3474,503,2025-08-17,Liquidificador,Eletrodomésticos,4,179.41,pendente,Luna da Luz,liviamartinsexample.org,948.209.263-57,Macedo,PB,email: e-mail inválido
+3512,733,2025-07-16,Monitor,Informática,,1143.76,aprovado,Sr. Miguel Siqueira,joao-miguelcaldeira@example.org,577.561.561-10,Carvalho,AM,quantidade: valor não positivo
+3517,1000,2025-03-08,Cadeira,Móveis,-1,423.96,aprovado,Matteo Castro,acardoso@example.net,792.192.215-51,Vasconcelos de Farias,AC,quantidade: valor não positivo
+3523,174,2025-12-22,Carregador,Telefonia,3,78.76,pendente,Dra. Allana Caldeira,cjesusexample.net,968.564.388-18,Farias de Novais,PI,email: e-mail inválido
+3533,1982,2025-09-18,Teclado,Informática,5,131.10,aprovado,Maysa Azevedo,theo75example.net,882.416.034-44,da Mota,MS,email: e-mail inválido
+3542,258,2025-10-27,Fone de ouvido,Telefonia,-1,268.50,aprovado,Maria Isis Azevedo,oliver96@example.com,260.954.545-22,Cavalcanti de das Neves,RJ,quantidade: valor não positivo
+3543,2110,2025-04-17,Mesa,Móveis,3,953.98,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3556,2260,2025-09-14,Sofá,Móveis,3,2800.26,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3590,2334,2025-05-23,Box de livros,Livros,1,192.27,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3611,2162,2025-11-06,Sofá,Móveis,4,2264.62,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3617,1287,2025-08-07,Mouse,Informática,5,91.80,aprovado,Antonella Guerra,duarteraviexample.net,759.776.218-68,Santos,RO,email: e-mail inválido
+3661,627,2025-10-10,Teclado,Informática,2,"R$ 134,94",aprovado,Dra. Natália Ribeiro,fariasbenicioexample.org,039.306.638-05,Jesus Alegre,RN,email: e-mail inválido
+3669,1971,2025-02-22,Box de livros,Livros,3,200.64,pendente,Ana Júlia Rezende,gcorreiaexample.net,883.515.696-31,da Paz de Rocha,RR,email: e-mail inválido
+3689,1591,03/05/2025,Mouse,Informática,4,84.09,pendente,Dr. Apollo Alves,sophiabritoexample.net,453.000.010-90,Alves da Prata,SE,email: e-mail inválido
+3694,804,29/11/2025,Notebook,Informática,0,3067.34, CANCELADO ,  AUGUSTO DA CUNHA ,nina16@example.com,397.426.468-05,da Mota do Sul,SP,quantidade: valor não positivo
+3715,797,2025-04-09,Micro-ondas,Eletrodomésticos,2,"R$ 798,03",aprovado,Isaac Freitas,hcasa-grandeexample.org,552.608.053-64,da Rosa da Prata,PB,email: e-mail inválido
+3735,201,2025-01-26,Livro,Livros,,54.15,aprovado,Bárbara Souza,maiteviana@example.net,435.671.900-08,Melo,CE,quantidade: valor não positivo
+3736,153,06/05/2025,Carregador,Telefonia,,84.58,aprovado,Asafe Lima,rodriguesluara@example.org,299.033.324-08,Viana,TO,quantidade: valor não positivo
+3758,1197,2025-06-10,Box de livros,Livros,0,183.67,aprovado,Thomas Camargo,rcasa-grande@example.net,526.152.503-96,Rocha,AP,quantidade: valor não positivo
+3806,1308,2025-04-23,Sofá,Móveis,3,2474.70,aprovado,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+3848,901,2025-05-26,Mouse,Informática,3,"R$ 86,41",aprovado,Vitor Hugo Costa,amandada-rochaexample.com,845.904.803-95,Vargas do Galho,PB,email: e-mail inválido
+3907,1362,2025-05-21,Micro-ondas,Eletrodomésticos,4,691.84,aprovado,Lavínia Siqueira,noahcostelaexample.org,390.965.126-77,Moraes,SE,email: e-mail inválido
+3924,213,2025-01-18,Smartphone,Telefonia,5,2003.71,aprovado,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+3932,1651,2025-07-13,Mouse,Informática,,"R$ 81,28",pendente,Ana Lívia Cardoso,camaramanuella@example.org,932.634.998-58,Vieira,RR,quantidade: valor não positivo
+3959,128,2025-11-16,Geladeira,Eletrodomésticos,2,3499.69,aprovado,Davi Miguel Garcia,joao-pedroazevedoexample.net,132.796.428-76,Sá,RJ,email: e-mail inválido
+3984,2341,2025-03-12,Geladeira,Eletrodomésticos,4,4063.97,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+3987,571,2025-06-03,Liquidificador,Eletrodomésticos,0,171.04,aprovado,Juan Freitas,duarteleticia@example.com,125.812.347-92,Aparecida de Vasconcelos,MT,quantidade: valor não positivo
+4020,2428,2025-06-11,Sofá,Móveis,4,2359.20,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+4032,1163,2025-09-27,Cadeira,Móveis,,413.44,pendente,André Nogueira,acorreia@example.net,867.288.974-61,Campos,RJ,quantidade: valor não positivo
+4059,1673,2025-01-31,Mouse,Informática,5,71.60,pendente,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+4063,315,2025-08-13,Micro-ondas,Eletrodomésticos,3,633.41,cancelado,João Lucas Ribeiro,bryansilveiraexample.com,320.986.838-71,da Costa,SE,email: e-mail inválido
+4119,1012,2025-10-17,Micro-ondas,Eletrodomésticos,0,"R$ 800,98",aprovado,Pedro Miguel Lima,pietrorocha@example.org,096.204.120-36,da Mota da Mata,DF,quantidade: valor não positivo
+4125,503,2025-03-08,Smartphone,Telefonia,3,2407.96,pendente,Luna da Luz,liviamartinsexample.org,948.209.263-57,Macedo,PB,email: e-mail inválido
+4145,1865,2025-11-25,Box de livros,Livros,4,"R$ 208,67",aprovado,Luna das Neves,caue85example.com,019.048.001-73,Camargo,SC,email: e-mail inválido
+4170,2328,2025-06-02,Smartphone,Telefonia,3,2373.68,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+4249,2384,2025-01-26,Box de livros,Livros,,"R$ 197,51",aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida; quantidade: valor não positivo
+4264,2481,2025-01-20,Monitor,Informática,5,1159.11,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+4276,1347,2025-06-30,Box de livros,Livros,1,176.35,aprovado,Rhavi Vasconcelos,cunharavi-luccaexample.com,365.169.231-08,Ramos de Marques,ES,email: e-mail inválido
+4297,287,2025-05-24,Fone de ouvido,Telefonia,-1,"R$ 220,32",aprovado,Lorenzo Fogaça,milena64@example.org,451.765.267-00,Correia,AP,quantidade: valor não positivo
+4307,1308,2025-09-28,Sofá,Móveis,2,2205.88,aprovado,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+4390,1893,2025-02-02,Cadeira,Móveis,2,457.38,aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+4391,585,2025-01-16,Livro,Livros,3,55.18,cancelado,Sr. Arthur Gabriel Souza,dpiresexample.org,071.354.368-06,Machado do Oeste,CE,email: e-mail inválido
+4410,1673,2025-09-05,Liquidificador,Eletrodomésticos,2,155.05,aprovado,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+4418,797,2025-10-16,Mesa,Móveis,3,834.81,pendente,Isaac Freitas,hcasa-grandeexample.org,552.608.053-64,da Rosa da Prata,PB,email: e-mail inválido
+4477,1271,2025-01-27,Monitor,Informática,1,978.04,cancelado,Sabrina Caldeira,juliana92example.org,780.492.833-56,Martins de Campos,SC,email: e-mail inválido
+4495,332,2025-05-14,Sofá,Móveis,0,2677.82,pendente,Valentina Barros,maria-helena61@example.com,985.200.014-40,Martins,MA,quantidade: valor não positivo
+4515,627,2025-10-14,Mouse,Informática,1,77.98,aprovado,Dra. Natália Ribeiro,fariasbenicioexample.org,039.306.638-05,Jesus Alegre,RN,email: e-mail inválido
+4537,1814,2025-10-20,Mesa,Móveis,1,783.21,aprovado,Sr. Yago Duarte,briosexample.com,758.197.318-24,Caldeira de Freitas,DF,email: e-mail inválido
+4538,213,2025-03-16,Fone de ouvido,Telefonia,5,271.60,pendente,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+4542,917,2025-02-10,Livro,Livros,1,67.96,aprovado,Benício Teixeira,noliveiraexample.com,553.623.654-79,Moraes,pr,email: e-mail inválido
+4656,849,20/05/2025,Box de livros,Livros,,222.25,aprovado,Lucas Gabriel Marques,yasmin75@example.net,773.328.481-39,Sales,CE,quantidade: valor não positivo
+4682,210,2025-05-07,Carregador,Telefonia,3,81.41,cancelado,Pedro Garcia,joao-vitorsousaexample.org,498.577.355-76,Brito da Serra,PR,email: e-mail inválido
+4699,2102,2025-07-16,Sofá,Móveis,3,2649.56, APROVADO ,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+4703,798,2025-06-12,Livro,Livros,4,"R$ 59,36",aprovado,Rael Fogaça,lunnamontenegroexample.com,005.436.811-14,da Rosa,PB,email: e-mail inválido
+4715,1287,2025-08-21,Monitor,Informática,5,"R$ 1.132,05",aprovado,Antonella Guerra,duarteraviexample.net,759.776.218-68,Santos,RO,email: e-mail inválido
+4725,1186,2025-02-16,Livro,Livros,4,67.96,pendente,Srta. Emanuella Nascimento,isadora72example.net,119.610.427-11,Pastor,TO,email: e-mail inválido
+4768,565,2025-03-08,Notebook,Informática,0,3086.55,cancelado,Joaquim da Cunha,samuelda-conceicao@example.net,922.779.913-33,da Conceição,RR,quantidade: valor não positivo
+4811,832,2025-04-06,Liquidificador,Eletrodomésticos,4,162.64,aprovado,Carolina Abreu,josefonsecaexample.com,070.398.494-29,Carvalho,TO,email: e-mail inválido
+4817,585,30/06/2025,Geladeira,Eletrodomésticos,3,3579.86,aprovado,Sr. Arthur Gabriel Souza,dpiresexample.org,071.354.368-06,Machado do Oeste,CE,email: e-mail inválido
+4838,138,2025-09-03,Teclado,Informática,,"R$ 141,00",pendente,Dr. Luan Dias,oda-mata@example.org,511.445.923-64,Campos de Minas,DF,quantidade: valor não positivo
+4868,983,2025-02-25,Liquidificador,Eletrodomésticos,4,196.26,aprovado,Igor Rios,ravi-lucca48example.org,882.429.485-50,Campos Alegre,ap,email: e-mail inválido
+4873,1662,2025-10-12,Monitor,Informática,0,"R$ 1.145,15",aprovado,Sr. Lucas Gabriel Viana,kcavalcante@example.com,582.914.846-35,Silva das Pedras,SE,quantidade: valor não positivo
+4902,1029,2025-02-22,Micro-ondas,Eletrodomésticos,5,621.77,aprovado,Emanuella Rezende,ana-clara85example.org,569.916.604-18,Lima,RO,email: e-mail inválido
+4915,1003,2025-05-16,Micro-ondas,Eletrodomésticos,2,"R$ 730,83",aprovado,Apollo Pinto,ccamposexample.org,175.282.170-00,Farias,AC,email: e-mail inválido
+4928,407,2025-05-25,Sofá,Móveis,,2846.82,aprovado,Elisa Oliveira,luisasampaio@example.com,816.381.783-64,Rocha da Serra,MA,quantidade: valor não positivo
+4967,154,2025-10-27,Monitor,Informática,-1,1055.34,aprovado,Stephany Viana,acamargo@example.org,799.512.534-82,Rezende do Amparo,BA,quantidade: valor não positivo
+4976,656,2025-04-14,Livro,Livros,,63.36,aprovado,Francisco Vasconcelos,azevedothiago@example.com,463.324.546-52,Rocha,AM,quantidade: valor não positivo
+4984,1109,2025-01-02,Box de livros,Livros,4,213.89,pendente,Theodoro Guerra,ana-cecilia97example.com,541.108.927-16,Pires de da Cruz,SE,email: e-mail inválido
+4987,627,2025-04-14,Fone de ouvido,Telefonia,4,"R$ 240,82",pendente,Dra. Natália Ribeiro,fariasbenicioexample.org,039.306.638-05,Jesus Alegre,RN,email: e-mail inválido
+5013,460,2025-10-09,Fone de ouvido,Telefonia,3,216.60,aprovado,Sra. Joana Ribeiro,da-motaenzoexample.org,819.112.108-58,Gonçalves,RS,email: e-mail inválido
+5031,1186,2025-10-30,Monitor,Informática,1,948.49,aprovado,Srta. Emanuella Nascimento,isadora72example.net,119.610.427-11,Pastor,TO,email: e-mail inválido
+5044,1029,2025-01-15,Monitor,Informática,5,1254.53,aprovado,Emanuella Rezende,ana-clara85example.org,569.916.604-18,Lima,RO,email: e-mail inválido
+5054,798,2025-07-28,Livro,Livros,3,54.00,aprovado,Rael Fogaça,lunnamontenegroexample.com,005.436.811-14,da Rosa,PB,email: e-mail inválido
+5115,2243,2025-10-23,Mesa,Móveis,3,771.41,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+5141,460,2025-11-07,Carregador,Telefonia,3,85.55,aprovado,Sra. Joana Ribeiro,da-motaenzoexample.org,819.112.108-58,Gonçalves,RS,email: e-mail inválido
+5144,1635,2025-05-30,Geladeira,Eletrodomésticos,4,4241.37,pendente,Anthony Gabriel Martins,cunhajoao-guilhermeexample.net,259.347.086-00,Siqueira,RR,email: e-mail inválido
+5167,392,2025-10-02,Sofá,Móveis,4,2322.29,aprovado,  RAFAELA BARBOSA ,joao-gabriel73example.org,734.437.339-48,Jesus,DF,email: e-mail inválido
+5176,1052,18/01/2025,Carregador,Telefonia,3,77.40,aprovado,Davi Miguel Souza,vbarbosaexample.net,454.234.383-90,Gonçalves,MA,email: e-mail inválido
+5214,994,2025-12-08,Box de livros,Livros,-1,177.47,cancelado,Alexia Andrade,miguel32@example.com,932.181.249-05,Nogueira,TO,quantidade: valor não positivo
+5235,174,2025-10-08,Monitor,Informática,3,"R$ 1.054,36",pendente,Dra. Allana Caldeira,cjesusexample.net,968.564.388-18,Farias de Novais,PI,email: e-mail inválido
+5241,1865,2025-03-12,Teclado,Informática,1,131.97,cancelado,Luna das Neves,caue85example.com,019.048.001-73,Camargo,SC,email: e-mail inválido
+5256,1814,26/10/2025,Teclado,Informática,3,132.78,aprovado,Sr. Yago Duarte,briosexample.com,758.197.318-24,Caldeira de Freitas,DF,email: e-mail inválido
+5264,2363,2025-12-23,Notebook,Informática,1,3297.07,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+5267,1842,2025-07-22,Cadeira,Móveis,,397.86,aprovado,Sarah Sousa,kamillysousa@example.net,065.889.852-31,Lima de Carvalho,MA,quantidade: valor não positivo
+5312,210,08/06/2025,Cadeira,Móveis,3,413.97,aprovado,Pedro Garcia,joao-vitorsousaexample.org,498.577.355-76,Brito da Serra,PR,email: e-mail inválido
+5315,1384,2025-10-22,Fone de ouvido,Telefonia,5,224.26,aprovado,Ayla Porto,maria-lizrochaexample.net,071.189.527-96,Fonseca,SP,email: e-mail inválido
+5357,1887,22/05/2025,Carregador,Telefonia,0,97.18,pendente,  PEDRO SAMPAIO ,caldeirabrenda@example.com,221.162.404-92,Mendonça,SC,quantidade: valor não positivo
+5392,485,2025-04-15,Liquidificador,Eletrodomésticos,3,"R$ 189,09",aprovado,Sra. Catarina Câmara,ana-juliapiresexample.com,610.610.248-14,Gonçalves de Araújo,SC,email: e-mail inválido
+5405,1052,2025-05-29,Carregador,Telefonia,0,84.76,aprovado,Davi Miguel Souza,vbarbosaexample.net,454.234.383-90,Gonçalves,MA,email: e-mail inválido; quantidade: valor não positivo
+5415,223,10/12/2025,Fone de ouvido,Telefonia,0,239.58,cancelado,Daniela Machado,vinicius85@example.com,310.872.765-60,Correia do Galho,AC,quantidade: valor não positivo
+5422,1755,2025-06-23,Notebook,Informática,-1,3889.77,aprovado,Eloah da Rocha,leviabreu@example.org,360.593.143-09,Campos,PE,quantidade: valor não positivo
+5423,693,2025-04-10,Geladeira,Eletrodomésticos,,"R$ 3.834,07",aprovado,  ANA BEATRIZ FONSECA ,heloisacorreia@example.com,384.978.487-80,Ribeiro Alegre,AP,quantidade: valor não positivo
+5430,2039,2025-12-30,Smartphone,Telefonia,4,1911.36,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+5469,1865,2025-10-19,Monitor,Informática,1,1181.85,aprovado,Luna das Neves,caue85example.com,019.048.001-73,Camargo,SC,email: e-mail inválido
+5505,1979,2025-12-09,Teclado,Informática,,157.54,aprovado,Brenda Aragão,hgoncalves@example.com,843.014.866-31,Pereira de Lopes,RN,quantidade: valor não positivo
+5506,213,2025-05-19,Livro,Livros,4,52.18,aprovado,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+5510,802,2025-10-29,Mesa,Móveis,0,929.04,aprovado,Sr. Nicolas da Mota,alexandremontenegro@example.net,555.681.249-73,Pereira de Oliveira,SE,quantidade: valor não positivo
+5518,1968,05/03/2025,Fone de ouvido,Telefonia,2,228.66,pendente,Daniela Moura,isabellycasa-grandeexample.net,833.734.285-48,Brito de Fonseca,RN,email: e-mail inválido
+5566,2260,2025-02-05,Monitor,Informática,3,1025.23,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+5575,1944,2025-06-04,Sofá,Móveis,5,2579.69,aprovado,  EMANUELLA MONTENEGRO ,limayasminexample.net,788.590.940-97,Freitas,MG,email: e-mail inválido
+5580,1384,2025-07-26,Mesa,Móveis,2,820.08,aprovado,Ayla Porto,maria-lizrochaexample.net,071.189.527-96,Fonseca,SP,email: e-mail inválido
+5601,392,2025-01-03,Teclado,Informática,2,151.83,aprovado,  RAFAELA BARBOSA ,joao-gabriel73example.org,734.437.339-48,Jesus,DF,email: e-mail inválido
+5608,421,2025-04-24,Livro,Livros,-1,67.41,aprovado,Noah Campos,jabreu@example.net,338.529.641-21,Abreu da Praia,GO,quantidade: valor não positivo
+5619,251,2025-06-16,Teclado,Informática,,161.00,aprovado,Yasmin Cavalcante,mcirino@example.org,872.083.835-29,Camargo,SE,quantidade: valor não positivo
+5624,1635,2025-04-15,Liquidificador,Eletrodomésticos,5,171.57,pendente,Anthony Gabriel Martins,cunhajoao-guilhermeexample.net,259.347.086-00,Siqueira,RR,email: e-mail inválido
+5636,1384,2025-05-26,Mouse,Informática,3,82.34,aprovado,Ayla Porto,maria-lizrochaexample.net,071.189.527-96,Fonseca,SP,email: e-mail inválido
+5649,1045,2025-05-05,Liquidificador,Eletrodomésticos,,"R$ 176,08",aprovado,Lorenzo Machado,vitor-hugo96@example.net,136.802.588-95,Dias da Mata,MS,quantidade: valor não positivo
+5660,531,2025-02-18,Monitor,Informática,,1260.88,aprovado,Davi Miguel Moraes,qlima@example.com,153.343.558-80,Cavalcante,MT,quantidade: valor não positivo
+5665,1242,2025-12-19,Cadeira,Móveis,3,478.63,pendente,Sra. Catarina Freitas,mfernandesexample.net,621.227.514-95,Almeida Alegre,MS,email: e-mail inválido
+5688,1673,2025-06-03,Geladeira,Eletrodomésticos,5,3752.20,aprovado,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+5722,719,2025-09-25,Teclado,Informática,-1,148.97,cancelado,Davi Luiz Andrade,silveiranicolas@example.com,846.813.101-66,Caldeira de Minas,RS,quantidade: valor não positivo
+5759,900,2025-05-31,Teclado,Informática,0,151.52,aprovado,Erick Casa Grande,vgomes@example.com,108.111.662-52,Correia do Oeste,ES,quantidade: valor não positivo
+5794,1863,2025-08-02,Geladeira,Eletrodomésticos,0,3358.19,aprovado,Marcela Castro,ucampos@example.net,995.747.809-53,Camargo de Minas,PB,quantidade: valor não positivo
+5828,210,2025-05-28,Smartphone,Telefonia,5,"R$ 1.969,45",aprovado,Pedro Garcia,joao-vitorsousaexample.org,498.577.355-76,Brito da Serra,PR,email: e-mail inválido
+5854,1351,2025-10-22,Sofá,Móveis,0,2752.27,cancelado,Lunna Fonseca,oabreu@example.net,169.793.793-48,Pereira,RR,quantidade: valor não positivo
+5907,1690,2025-05-17,Cadeira,Móveis,1,474.11,aprovado,Pedro Lucas Barros,antony11example.org,900.971.919-73,Vieira do Galho,MT,email: e-mail inválido
+5914,502,01/08/2025,Teclado,Informática,5,160.23,aprovado,Joana Castro,vmartinsexample.org,902.533.636-16,Campos,BA,email: e-mail inválido
+5935,1442,10/10/2025,Liquidificador,Eletrodomésticos,2,200.32,pendente,Isaque da Mota,yago37example.com,145.758.185-00,da Cunha da Mata,AL,email: e-mail inválido
+5936,627,2025-04-16,Sofá,Móveis,3,2459.99, PENDENTE ,Dra. Natália Ribeiro,fariasbenicioexample.org,039.306.638-05,Jesus Alegre,RN,email: e-mail inválido
+5949,2420,2025-02-05,Carregador,Telefonia,1,91.11,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+5960,2245,2025-05-24,Mouse,Informática,3,74.76,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+5965,581,2025-07-27,Carregador,Telefonia,,79.99,cancelado,Ravy Teixeira,araujootto@example.net,411.997.818-43,Viana,RO,quantidade: valor não positivo
+5989,1339,2025-11-12,Mouse,Informática,-1,79.24,pendente,Carolina Siqueira,gabriela92@example.com,572.920.075-70,Novais,SC,quantidade: valor não positivo
+5994,1074,2025-09-15,Livro,Livros,-1,59.22,pendente,Lucas Monteiro,uduarte@example.com,240.053.745-30,da Rocha,PR,quantidade: valor não positivo
+6012,2441,2025-01-31,Smartphone,Telefonia,1,2110.76,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+6023,1545,2025-01-11,Liquidificador,Eletrodomésticos,1,162.00,pendente,Ana Julia Vasconcelos,jose-miguel33example.net,975.974.016-80,Ferreira dos Dourados,AM,email: e-mail inválido
+6028,2375,2025-02-01,Liquidificador,Eletrodomésticos,5,156.31,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+6033,1384,2025-03-04,Micro-ondas,Eletrodomésticos,5,"R$ 794,91",aprovado,Ayla Porto,maria-lizrochaexample.net,071.189.527-96,Fonseca,SP,email: e-mail inválido
+6037,1982,2025-07-24,Livro,Livros,5,65.07,aprovado,Maysa Azevedo,theo75example.net,882.416.034-44,da Mota,MS,email: e-mail inválido
+6056,503,2025-10-02,Liquidificador,Eletrodomésticos,1,196.00,aprovado,Luna da Luz,liviamartinsexample.org,948.209.263-57,Macedo,PB,email: e-mail inválido
+6074,1591,2025-07-09,Fone de ouvido,Telefonia,1,218.32,aprovado,Dr. Apollo Alves,sophiabritoexample.net,453.000.010-90,Alves da Prata,SE,email: e-mail inválido
+6082,197,2025-03-12,Cadeira,Móveis,0,403.35,aprovado,Cecília Vieira,ninada-luz@example.org,503.105.968-07,Cavalcanti,SC,quantidade: valor não positivo
+6098,1384,2025-06-24,Mesa,Móveis,4,895.22,pendente,Ayla Porto,maria-lizrochaexample.net,071.189.527-96,Fonseca,SP,email: e-mail inválido
+6100,1865,2025-05-06,Teclado,Informática,3,168.27,aprovado,Luna das Neves,caue85example.com,019.048.001-73,Camargo,SC,email: e-mail inválido
+6127,832,2025-04-21,Notebook,Informática,4,"R$ 3.150,00",pendente,Carolina Abreu,josefonsecaexample.com,070.398.494-29,Carvalho,TO,email: e-mail inválido
+6179,797,2025-10-20,Liquidificador,Eletrodomésticos,3,167.40, CANCELADO ,Isaac Freitas,hcasa-grandeexample.org,552.608.053-64,da Rosa da Prata,PB,email: e-mail inválido
+6181,1029,2025-10-16,Geladeira,Eletrodomésticos,2,3337.50,aprovado,Emanuella Rezende,ana-clara85example.org,569.916.604-18,Lima,RO,email: e-mail inválido
+6182,1812,2025-08-12,Teclado,Informática,0,168.29, APROVADO ,Dra. Emilly Mendes,aragaojose-miguel@example.net,821.518.412-00,Barbosa da Praia,ES,quantidade: valor não positivo
+6188,1308,15/10/2025,Micro-ondas,Eletrodomésticos,5,644.00,aprovado,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+6211,1380,2025-09-23,Micro-ondas,Eletrodomésticos,-1,690.40, APROVADO ,Giovanna Araújo,qrezende@example.org,909.616.605-11,Gomes,SE,quantidade: valor não positivo
+6237,639,11/09/2025,Sofá,Móveis,,2778.45,aprovado,Alexandre Duarte,maria-sophia82@example.com,828.196.208-92,da Cruz das Flores,MT,quantidade: valor não positivo
+6266,416,17/09/2025,Carregador,Telefonia,1,86.68,cancelado,Dra. Yasmin Novaes,lmendesexample.org,761.529.637-45,Santos dos Dourados,GO,email: e-mail inválido
+6277,69,2025-03-23,Livro,Livros,,61.81,aprovado,Alana Barros,da-cunhapedro@example.org,472.126.608-17,Peixoto de Nascimento,PI,quantidade: valor não positivo
+6286,175,2025-05-03,Notebook,Informática,1,3993.56,aprovado,Olívia Silva,marcela11example.net,892.570.117-04,Caldeira Paulista,ES,email: e-mail inválido
+6288,1017,2025-10-18,Fone de ouvido,Telefonia,-1,226.91,aprovado,Allana Andrade,maria-liznascimento@example.org,386.724.952-09,Aragão de Gonçalves,GO,quantidade: valor não positivo
+6308,1591,2025-09-14,Mouse,Informática,4,84.52,pendente,Dr. Apollo Alves,sophiabritoexample.net,453.000.010-90,Alves da Prata,SE,email: e-mail inválido
+6314,1347,2025-10-18,Notebook,Informática,2,3293.50,cancelado,Rhavi Vasconcelos,cunharavi-luccaexample.com,365.169.231-08,Ramos de Marques,ES,email: e-mail inválido
+6327,1186,2025-05-02,Teclado,Informática,1,145.81,cancelado,Srta. Emanuella Nascimento,isadora72example.net,119.610.427-11,Pastor,TO,email: e-mail inválido
+6352,1487,2025-01-13,Fone de ouvido,Telefonia,,245.00,aprovado,Luiz Miguel Siqueira,biancacosta@example.org,290.682.621-90,Abreu,DF,quantidade: valor não positivo
+6383,1008,2025-11-09,Cadeira,Móveis,,440.28,aprovado,Vitor Cirino,jade24@example.com,521.081.190-51,Peixoto,CE,quantidade: valor não positivo
+6388,2266,2025-05-22,Livro,Livros,2,53.20,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+6392,1968,08/06/2025,Geladeira,Eletrodomésticos,1,4172.47,aprovado,Daniela Moura,isabellycasa-grandeexample.net,833.734.285-48,Brito de Fonseca,RN,email: e-mail inválido
+6396,284,2025-10-31,Micro-ondas,Eletrodomésticos,1,647.07,aprovado,Beatriz Machado,fda-costaexample.net,423.290.614-20,Marques,SP,email: e-mail inválido
+6397,1389,2025-10-15,Carregador,Telefonia,,77.20,pendente,Clara Camargo,fernandespietro@example.org,900.585.642-41,Vasconcelos de Aragão,PR,quantidade: valor não positivo
+6440,1802,2025-11-20,Mesa,Móveis,,887.40, APROVADO ,Maria Vitória Peixoto,goncalvesluiz-otavio@example.com,518.775.306-11,Ribeiro,AP,quantidade: valor não positivo
+6446,1052,2025-02-21,Notebook,Informática,3,3150.17,aprovado,Davi Miguel Souza,vbarbosaexample.net,454.234.383-90,Gonçalves,MA,email: e-mail inválido
+6452,137,2025-12-20,Fone de ouvido,Telefonia,0,229.04,aprovado,Diego Silva,francisco03@example.net,900.180.549-35,da Rocha,PA,quantidade: valor não positivo
+6523,2008,2025-11-10,Cadeira,Móveis,4,"R$ 449,91",aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+6548,1297,2025-10-09,Teclado,Informática,1,170.78,aprovado,Thiago da Luz,wmouraexample.net,771.868.059-22,Andrade de Pinto,PA,email: e-mail inválido
+6616,128,2025-05-07,Sofá,Móveis,2,2466.69,cancelado,Davi Miguel Garcia,joao-pedroazevedoexample.net,132.796.428-76,Sá,RJ,email: e-mail inválido
+6620,1297,2025-06-29,Cadeira,Móveis,3,440.78,cancelado,Thiago da Luz,wmouraexample.net,771.868.059-22,Andrade de Pinto,PA,email: e-mail inválido
+6625,416,2025-10-26,Micro-ondas,Eletrodomésticos,3,634.70,aprovado,Dra. Yasmin Novaes,lmendesexample.org,761.529.637-45,Santos dos Dourados,GO,email: e-mail inválido
+6704,2424,2025-09-03,Teclado,Informática,5,141.75,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+6709,1591,28/06/2025,Micro-ondas,Eletrodomésticos,2,758.64,aprovado,Dr. Apollo Alves,sophiabritoexample.net,453.000.010-90,Alves da Prata,SE,email: e-mail inválido
+6713,1186,2025-09-09,Carregador,Telefonia,3,"R$ 98,96",aprovado,Srta. Emanuella Nascimento,isadora72example.net,119.610.427-11,Pastor,TO,email: e-mail inválido
+6718,1865,2025-08-12,Smartphone,Telefonia,4,2028.95,aprovado,Luna das Neves,caue85example.com,019.048.001-73,Camargo,SC,email: e-mail inválido
+6729,185,2025-02-26,Box de livros,Livros,2,198.61,aprovado,Evelyn Duarte,britolucas-gabrielexample.net,262.682.887-42,Ramos de Minas,PI,email: e-mail inválido
+6731,256,2025-12-20,Mouse,Informática,0,81.39,aprovado,Caroline Borges,dbrito@example.com,422.869.366-09,Marques do Amparo,RO,quantidade: valor não positivo
+6735,1833,2025-02-11,Livro,Livros,,60.03,aprovado,Lavínia Sá,maria-julia20@example.net,023.779.324-52,Moreira,AC,quantidade: valor não positivo
+6739,1252,2025-03-18,Notebook,Informática,-1,3752.50,aprovado,Oliver Montenegro,kevinrodrigues@example.org,463.679.012-05,Souza,RS,quantidade: valor não positivo
+6861,1449,2025-07-15,Smartphone,Telefonia,0,2400.71,aprovado,Stella Nogueira,leo37@example.net,694.045.112-93,Brito da Serra,RO,quantidade: valor não positivo
+6883,2012,2025-09-12,Smartphone,Telefonia,1,2255.36,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+6889,233,2025-02-25,Monitor,Informática,0,1110.83,aprovado,Guilherme Rodrigues,leonardo11@example.net,880.614.025-64,Nogueira,AL,quantidade: valor não positivo
+6893,1814,2025-11-25,Liquidificador,Eletrodomésticos,2,156.42,aprovado,Sr. Yago Duarte,briosexample.com,758.197.318-24,Caldeira de Freitas,DF,email: e-mail inválido
+6901,145,2025-12-21,Monitor,Informática,-1,1116.67,aprovado,Sr. Antônio Casa Grande,henrymoura@example.com,313.119.796-03,Santos,AP,quantidade: valor não positivo
+6914,1347,2025-10-30,Mouse,Informática,4,89.86,aprovado,Rhavi Vasconcelos,cunharavi-luccaexample.com,365.169.231-08,Ramos de Marques,ES,email: e-mail inválido
+6944,678,2025-03-02,Box de livros,Livros,1,187.89,aprovado,Joaquim Viana,duarteluigiexample.com,831.482.637-58,da Cruz de Marques,PE,email: e-mail inválido
+6945,1824,2025-12-27,Geladeira,Eletrodomésticos,4,3768.13,aprovado,Léo Pimenta,ldiasexample.net,911.759.557-60,Porto do Amparo,PI,email: e-mail inválido
+7062,1352,2025-03-02,Box de livros,Livros,1,185.34,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+7070,1824,2025-01-25,Smartphone,Telefonia,2,2470.02,aprovado,Léo Pimenta,ldiasexample.net,911.759.557-60,Porto do Amparo,PI,email: e-mail inválido
+7101,1352,2025-05-10,Box de livros,Livros,1,172.41,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+7107,2409,28/10/2025,Mesa,Móveis,,841.73,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida; quantidade: valor não positivo
+7112,1865,2025-04-30,Mesa,Móveis,5,774.75,aprovado,Luna das Neves,caue85example.com,019.048.001-73,Camargo,SC,email: e-mail inválido
+7115,185,2025-02-10,Geladeira,Eletrodomésticos,5,4247.05,pendente,Evelyn Duarte,britolucas-gabrielexample.net,262.682.887-42,Ramos de Minas,PI,email: e-mail inválido
+7122,569,2025-11-10,Geladeira,Eletrodomésticos,0,"R$ 3.709,34",aprovado,Olivia Caldeira,otto92@example.com,786.199.677-89,da Conceição Paulista,CE,quantidade: valor não positivo
+7129,1382,2025-06-05,Notebook,Informática,0,3276.51,cancelado,Levi Sales,isaac49@example.com,011.242.730-85,Santos,BA,quantidade: valor não positivo
+7135,1968,2025-12-13,Fone de ouvido,Telefonia,3,261.94,aprovado,Daniela Moura,isabellycasa-grandeexample.net,833.734.285-48,Brito de Fonseca,RN,email: e-mail inválido
+7136,185,2025-09-25,Mesa,Móveis,1,952.22,aprovado,Evelyn Duarte,britolucas-gabrielexample.net,262.682.887-42,Ramos de Minas,PI,email: e-mail inválido
+7162,2411,12/11/2025,Geladeira,Eletrodomésticos,1,"R$ 4.352,60",aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7182,2112,2025-06-02,Smartphone,Telefonia,1,2224.06,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7188,344,2025-02-10,Liquidificador,Eletrodomésticos,-1,183.58,aprovado,Dra. Liz Silveira,catarina04@example.net,425.766.874-15,da Rosa,RN,quantidade: valor não positivo
+7211,503,02/07/2025,Liquidificador,Eletrodomésticos,4,"R$ 176,12",aprovado,Luna da Luz,liviamartinsexample.org,948.209.263-57,Macedo,PB,email: e-mail inválido
+7223,1451,2025-08-26,Cadeira,Móveis,-1,398.61,aprovado,Vitória Carvalho,vargasalexandre@example.org,075.948.475-98,Silva das Pedras,DF,quantidade: valor não positivo
+7227,1052,17/03/2025,Livro,Livros,5,"R$ 58,64",aprovado,Davi Miguel Souza,vbarbosaexample.net,454.234.383-90,Gonçalves,MA,email: e-mail inválido
+7232,1734,2025-11-25,Box de livros,Livros,,190.38,aprovado,  LEVI NUNES ,npinto@example.net,671.576.934-61,Cavalcante do Galho,TO,quantidade: valor não positivo
+7243,118,03/10/2025,Geladeira,Eletrodomésticos,-1,3350.15,aprovado,Cauã Nascimento,emanuellyduarte@example.org,856.565.386-21,Pimenta Verde,PB,quantidade: valor não positivo
+7245,213,2025-11-21,Micro-ondas,Eletrodomésticos,4,697.52,aprovado,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+7247,325,2025-04-22,Box de livros,Livros,-1,178.13,pendente,Maria Helena da Rosa,xrios@example.org,259.813.511-36,Cardoso,PI,quantidade: valor não positivo
+7251,2383,2025-06-26,Box de livros,Livros,1,226.24,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7271,1977,2025-04-19,Geladeira,Eletrodomésticos,-1,3852.32,cancelado,Lucca Abreu,umoreira@example.net,207.847.176-30,Brito das Flores,AC,quantidade: valor não positivo
+7275,983,2025-12-15,Livro,Livros,4,64.64,aprovado,Igor Rios,ravi-lucca48example.org,882.429.485-50,Campos Alegre,ap,email: e-mail inválido
+7279,2156,2025-05-16,Geladeira,Eletrodomésticos,4,3312.86,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7305,983,2025-02-03,Box de livros,Livros,3,197.41,aprovado,Igor Rios,ravi-lucca48example.org,882.429.485-50,Campos Alegre,ap,email: e-mail inválido
+7306,2296,2025-01-04,Carregador,Telefonia,5,97.63,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7313,798,2025-01-12,Notebook,Informática,5,3266.87,cancelado,Rael Fogaça,lunnamontenegroexample.com,005.436.811-14,da Rosa,PB,email: e-mail inválido
+7322,1673,2025-10-12,Geladeira,Eletrodomésticos,4,4006.70,aprovado,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+7337,1271,2025-05-21,Livro,Livros,5,51.07,aprovado,Sabrina Caldeira,juliana92example.org,780.492.833-56,Martins de Campos,SC,email: e-mail inválido
+7346,701,2025-03-15,Mesa,Móveis,,828.78,pendente,Sr. Vicente Sales,maria-luizasa@example.net,748.741.645-36,Souza,MS,quantidade: valor não positivo
+7370,1863,2025-08-18,Sofá,Móveis,-1,2513.64,aprovado,Marcela Castro,ucampos@example.net,995.747.809-53,Camargo de Minas,PB,quantidade: valor não positivo
+7376,1242,2025-11-05,Micro-ondas,Eletrodomésticos,2,646.96,aprovado,Sra. Catarina Freitas,mfernandesexample.net,621.227.514-95,Almeida Alegre,MS,email: e-mail inválido
+7392,2115,2025-08-13,Cadeira,Móveis,1,501.73,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7420,1591,2025-04-20,Micro-ondas,Eletrodomésticos,5,633.11,aprovado,Dr. Apollo Alves,sophiabritoexample.net,453.000.010-90,Alves da Prata,SE,email: e-mail inválido
+7427,315,2025-10-12,Monitor,Informática,2,1018.51,aprovado,João Lucas Ribeiro,bryansilveiraexample.com,320.986.838-71,da Costa,SE,email: e-mail inválido
+7441,1814,2025-06-19,Monitor,Informática,1,965.82,pendente,Sr. Yago Duarte,briosexample.com,758.197.318-24,Caldeira de Freitas,DF,email: e-mail inválido
+7454,1352,2025-06-04,Micro-ondas,Eletrodomésticos,2,616.93,cancelado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+7483,1994,2025-01-13,Sofá,Móveis,-1,2704.29,cancelado,Ana Liz Freitas,stephany22@example.com,699.300.119-51,Vasconcelos,BA,quantidade: valor não positivo
+7486,648,2025-07-26,Monitor,Informática,-1,1213.43,aprovado,Arthur Pinto,albuquerqueyan@example.org,510.214.804-44,da Rosa,MA,quantidade: valor não positivo
+7488,2046,2025-10-11,Smartphone,Telefonia,2,2134.54, CANCELADO ,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7489,1305,2025-11-15,Micro-ondas,Eletrodomésticos,0,701.81,aprovado,Luana Fernandes,cassianoasafe@example.org,607.429.024-55,Ribeiro,RO,quantidade: valor não positivo
+7507,2231,2025-06-03,Sofá,Móveis,1,2820.73,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7547,1029,2025-12-07,Sofá,Móveis,3,"R$ 2.202,64",aprovado,Emanuella Rezende,ana-clara85example.org,569.916.604-18,Lima,RO,email: e-mail inválido
+7554,1673,2025-06-14,Monitor,Informática,3,1004.66, PENDENTE ,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+7600,1319,2025-12-05,Teclado,Informática,-1,154.07,aprovado,Fernando Vieira,luiz-fernando87@example.net,188.020.422-33,Aragão,RR,quantidade: valor não positivo
+7608,396,2025-02-17,Livro,Livros,-1,56.23,aprovado,Samuel Abreu,azevedolara@example.net,411.145.152-72,Araújo,PA,quantidade: valor não positivo
+7615,1025,2025-09-27,Mouse,Informática,0,76.66,cancelado,Vitor Gabriel Rodrigues,erickrocha@example.org,602.764.031-69,Nascimento dos Dourados,MT,quantidade: valor não positivo
+7628,1466,2025-08-20,Micro-ondas,Eletrodomésticos,0,804.83,aprovado,Alexia da Rosa,ugoncalves@example.net,974.377.556-02,Moraes de Fogaça,AC,quantidade: valor não positivo
+7638,1271,2025-01-15,Smartphone,Telefonia,4,2154.19,pendente,Sabrina Caldeira,juliana92example.org,780.492.833-56,Martins de Campos,SC,email: e-mail inválido
+7661,45,2025-07-30,Micro-ondas,Eletrodomésticos,0,747.10,aprovado,Ana Julia Pereira,xda-paz@example.org,127.761.060-68,Andrade de Pacheco,RN,quantidade: valor não positivo
+7677,1591,2025-04-22,Geladeira,Eletrodomésticos,5,3373.13,aprovado,Dr. Apollo Alves,sophiabritoexample.net,453.000.010-90,Alves da Prata,SE,email: e-mail inválido
+7727,2211,2025-12-15,Sofá,Móveis,2,2612.56,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7757,1138,06/04/2025,Fone de ouvido,Telefonia,,278.30,aprovado,Ana Gomes,melinanunes@example.com,309.266.353-52,Barros,AC,quantidade: valor não positivo
+7776,2047,04/07/2025,Liquidificador,Eletrodomésticos,3,184.43,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7785,1591,2025-08-18,Micro-ondas,Eletrodomésticos,3,653.96, APROVADO ,Dr. Apollo Alves,sophiabritoexample.net,453.000.010-90,Alves da Prata,SE,email: e-mail inválido
+7800,1591,10/03/2025,Mouse,Informática,2,77.89, CANCELADO ,Dr. Apollo Alves,sophiabritoexample.net,453.000.010-90,Alves da Prata,SE,email: e-mail inválido
+7822,1968,2025-08-20,Fone de ouvido,Telefonia,2,250.05,aprovado,Daniela Moura,isabellycasa-grandeexample.net,833.734.285-48,Brito de Fonseca,RN,email: e-mail inválido
+7835,931,2025-02-05,Mesa,Móveis,,865.38,aprovado,Sophie Aragão,moraesheitor@example.com,284.743.185-30,das Neves,PA,quantidade: valor não positivo
+7841,1352,2025-01-06,Mesa,Móveis,3,949.37,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+7851,884,2025-08-11,Notebook,Informática,,3342.50,aprovado,Maria Alice Carvalho,ucamara@example.org,403.154.642-40,Dias,AL,quantidade: valor não positivo
+7852,1555,2025-12-27,Sofá,Móveis,0,2369.03,aprovado,  MARIA FERNANDA GARCIA ,marquesgabriela@example.net,647.972.700-20,Silveira da Praia,PB,quantidade: valor não positivo
+7879,1921,2025-12-28,Mouse,Informática,,"R$ 81,85",pendente,Theodoro Leão,vasconcelosmariane@example.com,171.158.009-01,Barbosa,GO,quantidade: valor não positivo
+7890,2197,2025-08-04,Notebook,Informática,2,3607.76,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+7899,185,2025-08-04,Notebook,Informática,4,3286.13,pendente,Evelyn Duarte,britolucas-gabrielexample.net,262.682.887-42,Ramos de Minas,PI,email: e-mail inválido
+7915,1052,2025-04-05,Geladeira,Eletrodomésticos,5,3351.52,aprovado,Davi Miguel Souza,vbarbosaexample.net,454.234.383-90,Gonçalves,MA,email: e-mail inválido
+7918,1999,2025-02-15,Carregador,Telefonia,0,88.50,pendente,Esther Porto,fonsecafernanda@example.net,416.633.135-39,Rocha,MT,quantidade: valor não positivo
+7922,585,2025-04-08,Fone de ouvido,Telefonia,3,265.15,pendente,Sr. Arthur Gabriel Souza,dpiresexample.org,071.354.368-06,Machado do Oeste,CE,email: e-mail inválido
+8000,1090,2025-01-07,Carregador,Telefonia,0,87.84,pendente,Srta. Stella da Mota,vinicius04@example.com,933.409.112-66,Aragão do Oeste,PE,quantidade: valor não positivo
+8004,1971,2025-02-18,Liquidificador,Eletrodomésticos,4,196.76,pendente,Ana Júlia Rezende,gcorreiaexample.net,883.515.696-31,da Paz de Rocha,RR,email: e-mail inválido
+8016,1630,2025-08-14,Teclado,Informática,-1,170.62,aprovado,Luigi Vasconcelos,bgarcia@example.org,834.546.622-22,Barbosa de Goiás,rj,quantidade: valor não positivo
+8040,1865,2025-12-06,Monitor,Informática,2,937.86,pendente,Luna das Neves,caue85example.com,019.048.001-73,Camargo,SC,email: e-mail inválido
+8056,627,2025-10-29,Cadeira,Móveis,3,495.45,pendente,Dra. Natália Ribeiro,fariasbenicioexample.org,039.306.638-05,Jesus Alegre,RN,email: e-mail inválido
+8087,537,2025-05-09,Geladeira,Eletrodomésticos,-1,4357.88,pendente,Caio Cirino,asafe20@example.org,893.698.773-98,Santos da Mata,RS,quantidade: valor não positivo
+8088,2078,2025-04-14,Monitor,Informática,3,1073.42,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8115,2184,2025-01-28,Box de livros,Livros,4,192.72,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8134,678,2025-08-23,Monitor,Informática,5,1163.93,aprovado,Joaquim Viana,duarteluigiexample.com,831.482.637-58,da Cruz de Marques,PE,email: e-mail inválido
+8138,1765,2025-08-28,Box de livros,Livros,-1,175.89,aprovado,Gabriela Rocha,cmartins@example.com,545.637.934-18,da Conceição de Pimenta,SP,quantidade: valor não positivo
+8164,647,2025-11-04,Box de livros,Livros,0,192.47,aprovado,Isis Cunha,das-nevesapollo@example.org,477.437.945-04,Barbosa,TO,quantidade: valor não positivo
+8176,1968,2025-04-10,Sofá,Móveis,2,2318.05,pendente,Daniela Moura,isabellycasa-grandeexample.net,833.734.285-48,Brito de Fonseca,RN,email: e-mail inválido
+8190,755,2025-01-30,Fone de ouvido,Telefonia,1,271.70,aprovado,Srta. Maria Luiza Monteiro,jademoreiraexample.org,050.816.319-65,Albuquerque Alegre,SE,email: e-mail inválido
+8195,885,2025-01-13,Mouse,Informática,,77.76,pendente,Lívia Pimenta,sferreira@example.com,978.922.777-90,Pimenta do Campo,RO,quantidade: valor não positivo
+8266,2054,2025-06-25,Fone de ouvido,Telefonia,4,229.96,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8273,1982,2025-04-04,Fone de ouvido,Telefonia,1,263.66,aprovado,Maysa Azevedo,theo75example.net,882.416.034-44,da Mota,MS,email: e-mail inválido
+8357,2185,2025-12-28,Fone de ouvido,Telefonia,2,217.41,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8365,848,2025-08-04,Box de livros,Livros,1,183.17,pendente,Srta. Ana Cecília Ramos,crochaexample.com,954.208.134-08,Pimenta,ES,email: e-mail inválido
+8372,1690,2025-07-12,Cadeira,Móveis,-1,488.14,aprovado,Pedro Lucas Barros,antony11example.org,900.971.919-73,Vieira do Galho,MT,email: e-mail inválido; quantidade: valor não positivo
+8381,2297,2025-10-21,Micro-ondas,Eletrodomésticos,2,670.76,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8382,2316,2025-06-20,Box de livros,Livros,1,182.93,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8458,1673,2025-07-30,Mesa,Móveis,1,803.87,pendente,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+8462,210,2025-09-21,Liquidificador,Eletrodomésticos,4,158.73,aprovado,Pedro Garcia,joao-vitorsousaexample.org,498.577.355-76,Brito da Serra,PR,email: e-mail inválido
+8473,826,2025-10-22,Micro-ondas,Eletrodomésticos,4,605.40,aprovado,Srta. Maya Lopes,rlimaexample.org,920.089.228-04,Brito das Flores,AP,email: e-mail inválido
+8478,894,2025-03-13,Mouse,Informática,,73.58,cancelado,Ian Almeida,miguelda-cunha@example.com,664.490.814-49,Sá Alegre,PB,quantidade: valor não positivo
+8507,485,2025-09-07,Teclado,Informática,3,148.81,aprovado,Sra. Catarina Câmara,ana-juliapiresexample.com,610.610.248-14,Gonçalves de Araújo,SC,email: e-mail inválido
+8537,284,2025-02-28,Notebook,Informática,5,3060.42,pendente,Beatriz Machado,fda-costaexample.net,423.290.614-20,Marques,SP,email: e-mail inválido
+8542,1187,2025-05-31,Mesa,Móveis,,951.37,aprovado,Manuella Rios,da-costabenjamin@example.org,910.160.901-70,das Neves,PA,quantidade: valor não positivo
+8547,498,2025-02-18,Cadeira,Móveis,-1,"R$ 440,47",cancelado,Miguel Mendes,ribeiroeduardo@example.org,788.843.358-84,Moura,GO,quantidade: valor não positivo
+8567,284,2025-01-19,Liquidificador,Eletrodomésticos,3,206.59,aprovado,Beatriz Machado,fda-costaexample.net,423.290.614-20,Marques,SP,email: e-mail inválido
+8588,213,15/11/2025,Mesa,Móveis,2,"R$ 981,22",aprovado,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+8590,2272,2025-05-05,Geladeira,Eletrodomésticos,2,3753.11,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8596,392,2025-05-06,Mesa,Móveis,1,782.02,cancelado,  RAFAELA BARBOSA ,joao-gabriel73example.org,734.437.339-48,Jesus,DF,email: e-mail inválido
+8639,1118,2025-10-02,Mouse,Informática,,81.54,aprovado,Ana Camargo,tvasconcelos@example.org,570.222.468-07,Rodrigues,RJ,quantidade: valor não positivo
+8646,503,2025-01-26,Geladeira,Eletrodomésticos,4,3382.00,cancelado,Luna da Luz,liviamartinsexample.org,948.209.263-57,Macedo,PB,email: e-mail inválido
+8676,826,2025-05-16,Cadeira,Móveis,1,418.82,aprovado,Srta. Maya Lopes,rlimaexample.org,920.089.228-04,Brito das Flores,AP,email: e-mail inválido
+8713,1841,2025-01-06,Monitor,Informática,0,1250.96,aprovado,Hellena Borges,maya16@example.org,292.040.273-04,da Luz da Mata,GO,quantidade: valor não positivo
+8751,128,2025-01-27,Liquidificador,Eletrodomésticos,4,156.88,cancelado,Davi Miguel Garcia,joao-pedroazevedoexample.net,132.796.428-76,Sá,RJ,email: e-mail inválido
+8782,848,2025-08-12,Micro-ondas,Eletrodomésticos,4,704.62,aprovado,Srta. Ana Cecília Ramos,crochaexample.com,954.208.134-08,Pimenta,ES,email: e-mail inválido
+8788,399,2025-11-16,Mesa,Móveis,,922.04,aprovado,Sra. Cecilia Alves,mouraalana@example.net,664.419.980-17,Aparecida Alegre,SP,quantidade: valor não positivo
+8790,627,2025-09-25,Carregador,Telefonia,5,87.16,aprovado,Dra. Natália Ribeiro,fariasbenicioexample.org,039.306.638-05,Jesus Alegre,RN,email: e-mail inválido
+8801,1109,2025-07-15,Notebook,Informática,5,3004.22,aprovado,Theodoro Guerra,ana-cecilia97example.com,541.108.927-16,Pires de da Cruz,SE,email: e-mail inválido
+8804,210,2025-05-24,Carregador,Telefonia,1,90.95,aprovado,Pedro Garcia,joao-vitorsousaexample.org,498.577.355-76,Brito da Serra,PR,email: e-mail inválido
+8806,1893,2025-05-29,Livro,Livros,1,54.60,aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+8808,94,2025-11-14,Box de livros,Livros,0,176.51,aprovado,Helena Teixeira,enricomoura@example.com,918.925.184-90,Silva,PE,quantidade: valor não positivo
+8809,1673,28/06/2025,Monitor,Informática,4,975.77,aprovado,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+8823,797,2025-07-14,Teclado,Informática,1,146.90,aprovado,Isaac Freitas,hcasa-grandeexample.org,552.608.053-64,da Rosa da Prata,PB,email: e-mail inválido
+8824,2271,2025-06-02,Notebook,Informática,4,3808.92,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8833,925,2025-11-28,Livro,Livros,0,55.95,pendente,  PEDRO HENRIQUE DUARTE ,gaelda-conceicao@example.net,892.721.880-91,Gonçalves,ES,quantidade: valor não positivo
+8842,146,20/04/2025,Sofá,Móveis,-1,2806.94,aprovado,Dra. Maria Alice Câmara,gabrieladas-neves@example.net,799.399.069-60,Porto,RR,quantidade: valor não positivo
+8857,1865,2025-08-14,Fone de ouvido,Telefonia,2,217.92,aprovado,Luna das Neves,caue85example.com,019.048.001-73,Camargo,SC,email: e-mail inválido
+8886,2434,2025-11-03,Monitor,Informática,4,1036.27,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8893,315,2025-05-09,Mesa,Móveis,1,"R$ 852,86",aprovado,João Lucas Ribeiro,bryansilveiraexample.com,320.986.838-71,da Costa,SE,email: e-mail inválido
+8895,1879,2025-02-10,Sofá,Móveis,-1,2259.99,aprovado,Dr. Thales Pereira,isabelada-rocha@example.net,431.564.691-14,Barros,SE,quantidade: valor não positivo
+8905,1442,2025-12-21,Monitor,Informática,2,974.66,aprovado,Isaque da Mota,yago37example.com,145.758.185-00,da Cunha da Mata,AL,email: e-mail inválido
+8906,1824,2025-07-26,Mouse,Informática,3,79.57,aprovado,Léo Pimenta,ldiasexample.net,911.759.557-60,Porto do Amparo,PI,email: e-mail inválido
+8918,473,2025-02-13,Micro-ondas,Eletrodomésticos,-1,670.48, PENDENTE ,Maria da Luz,novaesenzo-gabriel@example.com,550.206.742-49,Cavalcanti Paulista,PA,quantidade: valor não positivo
+8923,848,2025-08-10,Livro,Livros,2,58.44, PENDENTE ,Srta. Ana Cecília Ramos,crochaexample.com,954.208.134-08,Pimenta,ES,email: e-mail inválido
+8968,1101,2025-08-30,Box de livros,Livros,-1,196.60,aprovado,Henrique Vieira,andre25@example.com,872.268.315-11,Oliveira,AP,quantidade: valor não positivo
+8973,417,2025-11-24,Box de livros,Livros,,188.31,aprovado,Dr. Theodoro da Paz,liz83@example.com,786.020.502-59,Albuquerque de Lima,RS,quantidade: valor não positivo
+8994,778,2025-06-27,Notebook,Informática,0,3319.99,pendente,Beatriz Carvalho,isabella08@example.org,748.645.846-21,Rios do Galho,CE,quantidade: valor não positivo
+9002,460,2025-01-11,Sofá,Móveis,4,2224.14,aprovado,Sra. Joana Ribeiro,da-motaenzoexample.org,819.112.108-58,Gonçalves,RS,email: e-mail inválido
+9007,1442,2025-08-22,Cadeira,Móveis,3,471.99,aprovado,Isaque da Mota,yago37example.com,145.758.185-00,da Cunha da Mata,AL,email: e-mail inválido
+9018,1164,2025-12-24,Liquidificador,Eletrodomésticos,5,167.71,aprovado,Lavínia Carvalho,jose-miguel78example.com,040.087.216-14,Cunha de Rocha,DF,email: e-mail inválido
+9029,584,2025-12-27,Mouse,Informática,,74.30,aprovado,Fernanda Cardoso,oliviacardoso@example.org,048.121.639-19,Teixeira Grande,ES,quantidade: valor não positivo
+9048,175,2025-12-19,Liquidificador,Eletrodomésticos,5,181.50, APROVADO ,Olívia Silva,marcela11example.net,892.570.117-04,Caldeira Paulista,ES,email: e-mail inválido
+9060,368,2025-12-30,Notebook,Informática,-1,3524.81,aprovado,Sra. Maria Flor Costela,acirino@example.com,514.693.912-87,da Luz,AC,quantidade: valor não positivo
+9109,1064,2025-10-13,Notebook,Informática,0,3676.91,aprovado,Sr. Lucas da Mata,jose60@example.com,605.207.322-51,Cirino,MT,quantidade: valor não positivo
+9117,1673,2025-10-30,Geladeira,Eletrodomésticos,1,4043.75,pendente,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+9120,1297,2025-10-02,Micro-ondas,Eletrodomésticos,4,689.54,aprovado,Thiago da Luz,wmouraexample.net,771.868.059-22,Andrade de Pinto,PA,email: e-mail inválido
+9174,1945,2025-12-02,Sofá,Móveis,,2544.28,aprovado,Juliana Garcia,milena06@example.net,512.664.601-01,Moura,SP,quantidade: valor não positivo
+9220,1944,2025-07-12,Monitor,Informática,4,1117.58,aprovado,  EMANUELLA MONTENEGRO ,limayasminexample.net,788.590.940-97,Freitas,MG,email: e-mail inválido
+9226,2442,2025-05-22,Mouse,Informática,3,75.92,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+9231,705,2025-05-07,Smartphone,Telefonia,,2209.21,cancelado,Lucas Gabriel Dias,cirinootavio@example.net,285.588.556-68,Novaes da Mata,SE,quantidade: valor não positivo
+9281,2096,2025-08-13,Teclado,Informática,-1,131.90,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida; quantidade: valor não positivo
+9296,677,2025-08-08,Box de livros,Livros,-1,173.99, PENDENTE ,Ana Júlia Oliveira,alicianovaes@example.com,817.018.114-30,Silveira da Serra,pa,quantidade: valor não positivo
+9305,1242,22/03/2025,Notebook,Informática,5,3044.78,pendente,Sra. Catarina Freitas,mfernandesexample.net,621.227.514-95,Almeida Alegre,MS,email: e-mail inválido
+9308,2117,2025-09-28,Notebook,Informática,1,3076.19,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+9339,1728,2025-02-20,Carregador,Telefonia,4,100.17,aprovado,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+9392,2481,2025-01-06,Mouse,Informática,1,87.93,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+9397,693,2025-02-22,Box de livros,Livros,-1,172.00,aprovado,  ANA BEATRIZ FONSECA ,heloisacorreia@example.com,384.978.487-80,Ribeiro Alegre,AP,quantidade: valor não positivo
+9399,1352,2025-05-21,Livro,Livros,3,54.31,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+9403,848,2025-06-02,Carregador,Telefonia,4,101.98,aprovado,Srta. Ana Cecília Ramos,crochaexample.com,954.208.134-08,Pimenta,ES,email: e-mail inválido
+9411,1814,2025-12-19,Box de livros,Livros,5,173.53, PENDENTE ,Sr. Yago Duarte,briosexample.com,758.197.318-24,Caldeira de Freitas,DF,email: e-mail inválido
+9429,1355,2025-02-12,Notebook,Informática,,3234.43, APROVADO ,Bruno Moura,hda-paz@example.com,678.147.642-46,Dias,MG,quantidade: valor não positivo
+9449,1308,2025-03-26,Monitor,Informática,3,1026.33,cancelado,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+9456,1649,2025-02-24,Liquidificador,Eletrodomésticos,0,156.36,aprovado,Dr. Henry Gabriel Fernandes,ana-luiza81@example.com,418.227.712-00,Santos de Aragão,PB,quantidade: valor não positivo
+9463,502,2025-11-04,Carregador,Telefonia,-1,100.01,aprovado,Joana Castro,vmartinsexample.org,902.533.636-16,Campos,BA,email: e-mail inválido; quantidade: valor não positivo
+9482,798,2025-12-04,Box de livros,Livros,2,174.17,pendente,Rael Fogaça,lunnamontenegroexample.com,005.436.811-14,da Rosa,PB,email: e-mail inválido
+9487,458,2025-01-12,Geladeira,Eletrodomésticos,-1,3554.37,pendente,Mariane Cardoso,lsiqueira@example.com,271.153.798-66,Duarte,MT,quantidade: valor não positivo
+9504,1352,2025-07-15,Monitor,Informática,5,1049.38,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+9557,1287,2025-04-06,Notebook,Informática,1,3791.34,aprovado,Antonella Guerra,duarteraviexample.net,759.776.218-68,Santos,RO,email: e-mail inválido
+9592,837,2025-05-21,Geladeira,Eletrodomésticos,0,"R$ 3.682,43",aprovado,Vitor Gabriel Barros,diegoandrade@example.com,764.608.287-25,Macedo Paulista,MT,quantidade: valor não positivo
+9609,909,2025-09-18,Carregador,Telefonia,,89.82,aprovado,Melissa Cassiano,npastor@example.net,565.170.244-09,Santos,RN,quantidade: valor não positivo
+9618,1308,06/07/2025,Sofá,Móveis,2,2163.16,aprovado,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+9621,315,2025-03-01,Fone de ouvido,Telefonia,4,255.34,cancelado,João Lucas Ribeiro,bryansilveiraexample.com,320.986.838-71,da Costa,SE,email: e-mail inválido
+9642,1118,2025-06-24,Notebook,Informática,,3742.30,pendente,Ana Camargo,tvasconcelos@example.org,570.222.468-07,Rodrigues,RJ,quantidade: valor não positivo
+9680,1987,2025-08-17,Mouse,Informática,0,88.26,aprovado,Sr. João Lucas Rocha,da-cunhamaria-luiza@example.com,342.021.375-15,Borges dos Dourados,RR,quantidade: valor não positivo
+9683,1982,2025-04-17,Monitor,Informática,4,1121.67,aprovado,Maysa Azevedo,theo75example.net,882.416.034-44,da Mota,MS,email: e-mail inválido
+9695,1547,2025-10-24,Micro-ondas,Eletrodomésticos,2,648.07,aprovado,Rodrigo Mendes,josue30example.com,181.452.824-54,Machado de Goiás,AP,email: e-mail inválido
+9706,2310,25/05/2025,Monitor,Informática,2,1075.65,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+9722,1070,2025-04-30,Cadeira,Móveis,-1,452.20,aprovado,Lucas Pimenta,camila34@example.org,646.919.897-06,Monteiro da Mata,AC,quantidade: valor não positivo
+9725,1052,2025-06-16,Livro,Livros,2,56.62, APROVADO ,Davi Miguel Souza,vbarbosaexample.net,454.234.383-90,Gonçalves,MA,email: e-mail inválido
+9737,1442,2025-09-24,Carregador,Telefonia,3,79.79,aprovado,Isaque da Mota,yago37example.com,145.758.185-00,da Cunha da Mata,AL,email: e-mail inválido
+9740,284,2025-04-21,Fone de ouvido,Telefonia,-1,285.05,aprovado,Beatriz Machado,fda-costaexample.net,423.290.614-20,Marques,SP,email: e-mail inválido; quantidade: valor não positivo
+9744,2268,2025-03-18,Sofá,Móveis,1,2463.01,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+9755,1728,04/01/2025,Livro,Livros,4,68.13,pendente,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+9769,1591,2025-11-22,Notebook,Informática,3,3355.92,aprovado,Dr. Apollo Alves,sophiabritoexample.net,453.000.010-90,Alves da Prata,SE,email: e-mail inválido
+9790,1442,2025-05-24,Box de livros,Livros,2,190.00,pendente,Isaque da Mota,yago37example.com,145.758.185-00,da Cunha da Mata,AL,email: e-mail inválido
+9794,1809,2025-06-03,Smartphone,Telefonia,,"R$ 1.912,31",aprovado,Sra. Jade Câmara,pachecoantonella@example.org,849.033.719-56,Rocha de Minas,RS,quantidade: valor não positivo
+9798,797,2025-07-28,Liquidificador,Eletrodomésticos,1,194.89,cancelado,Isaac Freitas,hcasa-grandeexample.org,552.608.053-64,da Rosa da Prata,PB,email: e-mail inválido
+9853,1308,2025-02-23,Liquidificador,Eletrodomésticos,4,"R$ 188,95",aprovado,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+9859,503,2025-10-18,Livro,Livros,4,54.00,aprovado,Luna da Luz,liviamartinsexample.org,948.209.263-57,Macedo,PB,email: e-mail inválido
+9867,901,2025-10-01,Micro-ondas,Eletrodomésticos,4,783.43,aprovado,Vitor Hugo Costa,amandada-rochaexample.com,845.904.803-95,Vargas do Galho,PB,email: e-mail inválido
+9886,869,2025-06-07,Liquidificador,Eletrodomésticos,,174.95,pendente,Apollo Freitas,rafaela00@example.org,701.481.462-10,Vargas,BA,quantidade: valor não positivo
+9922,1308,2025-04-14,Liquidificador,Eletrodomésticos,1,161.93,aprovado,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+9973,1029,2025-05-08,Notebook,Informática,5,3721.20,aprovado,Emanuella Rezende,ana-clara85example.org,569.916.604-18,Lima,RO,email: e-mail inválido
+9986,755,2025-12-24,Sofá,Móveis,1,2311.00,aprovado,Srta. Maria Luiza Monteiro,jademoreiraexample.org,050.816.319-65,Albuquerque Alegre,SE,email: e-mail inválido
+10032,1362,2025-12-25,Mesa,Móveis,3,810.00,pendente,Lavínia Siqueira,noahcostelaexample.org,390.965.126-77,Moraes,SE,email: e-mail inválido
+10055,1893,2025-06-23,Notebook,Informática,3,"R$ 3.675,40",aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+10073,1571,2025-05-09,Geladeira,Eletrodomésticos,-1,3613.04,aprovado,Ana Vitória Brito,duartemelina@example.org,368.829.633-80,Duarte da Mata,DF,quantidade: valor não positivo
+10085,1905,30/09/2025,Mouse,Informática,0,72.20,aprovado,Isaac Jesus,ipimenta@example.org,463.567.982-97,Aparecida do Norte,SE,quantidade: valor não positivo
+10090,870,2025-08-13,Liquidificador,Eletrodomésticos,,163.84,aprovado,Vitória Pires,monteirolucas@example.org,631.717.617-50,Viana de da Cruz,DF,quantidade: valor não positivo
+10097,2155,16/12/2025,Notebook,Informática,2,3240.73,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10106,1545,23/10/2025,Carregador,Telefonia,2,92.77,pendente,Ana Julia Vasconcelos,jose-miguel33example.net,975.974.016-80,Ferreira dos Dourados,AM,email: e-mail inválido
+10137,1720,2025-06-09,Micro-ondas,Eletrodomésticos,-1,767.05,aprovado,Theodoro Teixeira,martinsmaria-vitoria@example.net,433.764.561-60,Pacheco do Galho,AC,quantidade: valor não positivo
+10228,461,2025-03-19,Teclado,Informática,-1,161.68,aprovado,Noah Barbosa,epires@example.org,641.296.681-10,Ferreira do Amparo,RO,quantidade: valor não positivo
+10239,2241,27/02/2025,Teclado,Informática,3,169.06,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10242,1082,30/09/2025,Fone de ouvido,Telefonia,4,"R$ 283,55",aprovado,Lavínia Moreira,gael-henriquemacedoexample.org,156.663.958-15,Martins,RR,email: e-mail inválido
+10284,2159,2025-06-18,Liquidificador,Eletrodomésticos,2,198.77,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10300,485,2025-07-26,Cadeira,Móveis,3,421.04,aprovado,Sra. Catarina Câmara,ana-juliapiresexample.com,610.610.248-14,Gonçalves de Araújo,SC,email: e-mail inválido
+10304,485,2025-08-03,Geladeira,Eletrodomésticos,2,3239.09,aprovado,Sra. Catarina Câmara,ana-juliapiresexample.com,610.610.248-14,Gonçalves de Araújo,SC,email: e-mail inválido
+10309,503,2025-10-02,Monitor,Informática,5,1052.34, APROVADO ,Luna da Luz,liviamartinsexample.org,948.209.263-57,Macedo,PB,email: e-mail inválido
+10312,202,2025-11-24,Sofá,Móveis,,"R$ 2.666,14",cancelado,Aurora Azevedo,pedro-miguel51@example.net,657.598.642-03,Correia do Norte,AL,quantidade: valor não positivo
+10313,416,2025-05-07,Cadeira,Móveis,4,451.44,pendente,Dra. Yasmin Novaes,lmendesexample.org,761.529.637-45,Santos dos Dourados,GO,email: e-mail inválido
+10321,486,2025-06-22,Fone de ouvido,Telefonia,-1,276.75,aprovado,Nathan Mendes,ravynogueira@example.com,864.618.617-26,Melo,TO,quantidade: valor não positivo
+10324,213,2025-09-22,Fone de ouvido,Telefonia,4,218.32,aprovado,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+10337,1352,2025-09-05,Micro-ondas,Eletrodomésticos,1,699.75,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+10358,848,2025-07-16,Smartphone,Telefonia,-1,2168.19,pendente,Srta. Ana Cecília Ramos,crochaexample.com,954.208.134-08,Pimenta,ES,email: e-mail inválido; quantidade: valor não positivo
+10365,1156,2025-01-19,Geladeira,Eletrodomésticos,0,3913.97,aprovado,  JOSÉ PEDRO PINTO ,francisco93@example.com,133.475.670-80,Cunha,AL,quantidade: valor não positivo
+10369,831,2025-05-09,Micro-ondas,Eletrodomésticos,0,691.63,pendente,Diego Pereira,gfarias@example.net,892.721.832-94,Aparecida de Dias,AP,quantidade: valor não positivo
+10376,2409,2025-02-23,Mesa,Móveis,2,992.62,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10385,1977,04/01/2025,Notebook,Informática,,3243.02,aprovado,Lucca Abreu,umoreira@example.net,207.847.176-30,Brito das Flores,AC,quantidade: valor não positivo
+10396,1029,2025-08-14,Micro-ondas,Eletrodomésticos,3,799.62,pendente,Emanuella Rezende,ana-clara85example.org,569.916.604-18,Lima,RO,email: e-mail inválido
+10407,959,2025-07-16,Mesa,Móveis,0,782.26,pendente,Anthony Cavalcante,cavalcantemurilo@example.net,109.022.005-77,Vieira,SC,quantidade: valor não positivo
+10432,1893,15/05/2025,Liquidificador,Eletrodomésticos,2,165.00,aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+10445,485,2025-02-24,Teclado,Informática,2,133.50,pendente,Sra. Catarina Câmara,ana-juliapiresexample.com,610.610.248-14,Gonçalves de Araújo,SC,email: e-mail inválido
+10462,200,2025-09-09,Cadeira,Móveis,0,"R$ 435,60",aprovado,Isis da Luz,xnunes@example.net,255.154.957-48,Sousa Grande,GO,quantidade: valor não positivo
+10479,460,2025-10-20,Notebook,Informática,4,3409.44,pendente,Sra. Joana Ribeiro,da-motaenzoexample.org,819.112.108-58,Gonçalves,RS,email: e-mail inválido
+10490,1082,2025-06-08,Liquidificador,Eletrodomésticos,3,182.02,aprovado,Lavínia Moreira,gael-henriquemacedoexample.org,156.663.958-15,Martins,RR,email: e-mail inválido
+10494,502,2025-01-19,Fone de ouvido,Telefonia,1,216.04, APROVADO ,Joana Castro,vmartinsexample.org,902.533.636-16,Campos,BA,email: e-mail inválido
+10500,2273,2025-09-11,Mouse,Informática,5,86.11,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10509,1544,2025-03-26,Livro,Livros,-1,"R$ 68,68",cancelado,Beatriz da Costa,anna-liznovaes@example.com,211.158.447-92,Cirino,AL,quantidade: valor não positivo
+10521,1824,01/03/2025,Mesa,Móveis,4,786.51,aprovado,Léo Pimenta,ldiasexample.net,911.759.557-60,Porto do Amparo,PI,email: e-mail inválido
+10527,392,2025-11-24,Cadeira,Móveis,4,"R$ 499,98",pendente,  RAFAELA BARBOSA ,joao-gabriel73example.org,734.437.339-48,Jesus,DF,email: e-mail inválido
+10535,2328,2025-02-05,Smartphone,Telefonia,3,2181.69,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10562,1287,12/11/2025,Carregador,Telefonia,3,93.84,aprovado,Antonella Guerra,duarteraviexample.net,759.776.218-68,Santos,RO,email: e-mail inválido
+10565,1893,2025-05-25,Mesa,Móveis,5,805.22,aprovado,Brayan da Cunha,luana54example.net,020.723.637-21,Siqueira da Prata,go,email: e-mail inválido
+10567,460,2025-04-03,Smartphone,Telefonia,4,"R$ 2.420,16",aprovado,Sra. Joana Ribeiro,da-motaenzoexample.org,819.112.108-58,Gonçalves,RS,email: e-mail inválido
+10593,1297,2025-05-25,Carregador,Telefonia,5,87.21,aprovado,Thiago da Luz,wmouraexample.net,771.868.059-22,Andrade de Pinto,PA,email: e-mail inválido
+10606,503,2025-03-09,Sofá,Móveis,5,2179.67,cancelado,Luna da Luz,liviamartinsexample.org,948.209.263-57,Macedo,PB,email: e-mail inválido
+10611,983,2025-12-01,Mesa,Móveis,3,847.55,pendente,Igor Rios,ravi-lucca48example.org,882.429.485-50,Campos Alegre,ap,email: e-mail inválido
+10615,834,2025-08-16,Smartphone,Telefonia,4,1890.57,aprovado,Bento Viana,dante11example.net,881.801.087-59,Vieira,MS,email: e-mail inválido
+10620,785,2025-01-20,Notebook,Informática,-1,3425.97,aprovado,Allana Vasconcelos,da-conceicaomaria@example.org,955.371.820-50,Alves,BA,quantidade: valor não positivo
+10631,2300,2025-03-28,Liquidificador,Eletrodomésticos,3,201.87,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10643,1242,18/01/2025,Fone de ouvido,Telefonia,2,250.43,aprovado,Sra. Catarina Freitas,mfernandesexample.net,621.227.514-95,Almeida Alegre,MS,email: e-mail inválido
+10651,1352,2025-07-07,Liquidificador,Eletrodomésticos,5,177.33,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+10666,2007,2025-05-30,Smartphone,Telefonia,1,2493.43,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10673,723,2025-04-09,Geladeira,Eletrodomésticos,-1,3413.69,aprovado,Lucca Moura,da-luzvicente@example.com,482.826.560-03,Sousa,PI,quantidade: valor não positivo
+10702,2185,2025-04-06,Micro-ondas,Eletrodomésticos,2,786.15, APROVADO ,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10718,2127,2025-02-28,Notebook,Informática,4,3909.33, APROVADO ,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10729,470,2025-03-25,Carregador,Telefonia,-1,90.09,aprovado,Vitória da Costa,fribeiro@example.com,222.058.672-37,Barbosa,MT,quantidade: valor não positivo
+10732,502,2025-04-28,Box de livros,Livros,5,215.80,pendente,Joana Castro,vmartinsexample.org,902.533.636-16,Campos,BA,email: e-mail inválido
+10737,1690,2025-01-09,Fone de ouvido,Telefonia,5,252.78,aprovado,Pedro Lucas Barros,antony11example.org,900.971.919-73,Vieira do Galho,MT,email: e-mail inválido
+10746,315,2025-05-08,Geladeira,Eletrodomésticos,4,4224.14,pendente,João Lucas Ribeiro,bryansilveiraexample.com,320.986.838-71,da Costa,SE,email: e-mail inválido
+10747,1728,2025-07-19,Micro-ondas,Eletrodomésticos,5,763.40,aprovado,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+10749,2069,2025-08-31,Geladeira,Eletrodomésticos,4,3839.32,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10766,1297,2025-10-10,Smartphone,Telefonia,2,2319.18,pendente,Thiago da Luz,wmouraexample.net,771.868.059-22,Andrade de Pinto,PA,email: e-mail inválido
+10767,2374,2025-09-02,Smartphone,Telefonia,4,2036.03,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10782,2108,2025-01-21,Cadeira,Móveis,5,441.66,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10789,2059,2025-10-18,Teclado,Informática,2,128.19,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10807,834,2025-01-01,Carregador,Telefonia,3,"R$ 93,88",cancelado,Bento Viana,dante11example.net,881.801.087-59,Vieira,MS,email: e-mail inválido
+10818,2312,2025-08-15,Sofá,Móveis,3,2314.63,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10842,1545,07/10/2025,Livro,Livros,5,54.32,aprovado,Ana Julia Vasconcelos,jose-miguel33example.net,975.974.016-80,Ferreira dos Dourados,AM,email: e-mail inválido
+10852,213,2025-04-19,Box de livros,Livros,4,170.10,aprovado,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+10856,1626,2025-08-07,Box de livros,Livros,-1,214.31,aprovado,Mariah Nunes,sophia57@example.com,069.414.956-00,Nascimento de Pimenta,RN,quantidade: valor não positivo
+10876,2151,2025-12-17,Carregador,Telefonia,2,97.91,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+10884,1944,16/12/2025,Teclado,Informática,5,151.51,aprovado,  EMANUELLA MONTENEGRO ,limayasminexample.net,788.590.940-97,Freitas,MG,email: e-mail inválido
+10917,1690,2025-11-05,Box de livros,Livros,3,209.93,cancelado,Pedro Lucas Barros,antony11example.org,900.971.919-73,Vieira do Galho,MT,email: e-mail inválido
+10920,1638,2025-05-02,Geladeira,Eletrodomésticos,0,3894.67,aprovado,Zoe Moreira,imoura@example.net,422.146.564-64,Peixoto,PI,quantidade: valor não positivo
+10938,826,2025-02-01,Cadeira,Móveis,2,491.28,aprovado,Srta. Maya Lopes,rlimaexample.org,920.089.228-04,Brito das Flores,AP,email: e-mail inválido
+10946,1271,2025-01-13,Mouse,Informática,2,71.94,aprovado,Sabrina Caldeira,juliana92example.org,780.492.833-56,Martins de Campos,SC,email: e-mail inválido
+10955,213,2025-09-26,Monitor,Informática,4,"R$ 1.229,10",aprovado,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido
+10974,128,2025-05-15,Mouse,Informática,4,90.79,cancelado,Davi Miguel Garcia,joao-pedroazevedoexample.net,132.796.428-76,Sá,RJ,email: e-mail inválido
+10976,175,06/01/2025,Mesa,Móveis,3,"R$ 876,98",aprovado,Olívia Silva,marcela11example.net,892.570.117-04,Caldeira Paulista,ES,email: e-mail inválido
+11004,1423,2025-10-11,Mesa,Móveis,0,912.86,aprovado,Sr. Bento Marques,domgoncalves@example.net,612.947.302-82,Melo,MT,quantidade: valor não positivo
+11014,826,2025-03-24,Fone de ouvido,Telefonia,4,225.00,pendente,Srta. Maya Lopes,rlimaexample.org,920.089.228-04,Brito das Flores,AP,email: e-mail inválido
+11087,1029,2025-12-18,Carregador,Telefonia,1,87.30,aprovado,Emanuella Rezende,ana-clara85example.org,569.916.604-18,Lima,RO,email: e-mail inválido
+11092,483,2025-05-06,Box de livros,Livros,,215.73,cancelado,Maria Sophia Martins,novaisbenjamim@example.com,975.368.808-39,Guerra,AP,quantidade: valor não positivo
+11119,1673,2025-03-29,Teclado,Informática,5,170.24,cancelado,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+11121,1050,2025-07-22,Cadeira,Móveis,,428.05,pendente,  EDUARDA CASA GRANDE ,diasrael@example.net,427.279.058-74,Porto,PR,quantidade: valor não positivo
+11122,1029,2025-05-02,Monitor,Informática,4,"R$ 1.250,83",aprovado,Emanuella Rezende,ana-clara85example.org,569.916.604-18,Lima,RO,email: e-mail inválido
+11204,1340,2025-07-13,Smartphone,Telefonia,,2113.83,aprovado,Anthony Fernandes,sampaioravi@example.org,863.454.520-25,Marques do Campo,MT,quantidade: valor não positivo
+11206,416,2025-08-04,Geladeira,Eletrodomésticos,2,3271.95,aprovado,Dra. Yasmin Novaes,lmendesexample.org,761.529.637-45,Santos dos Dourados,GO,email: e-mail inválido
+11210,1635,2025-07-24,Teclado,Informática,3,142.22,aprovado,Anthony Gabriel Martins,cunhajoao-guilhermeexample.net,259.347.086-00,Siqueira,RR,email: e-mail inválido
+11214,2022,2025-01-13,Notebook,Informática,2,3302.97,aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+11219,2199,2025-10-02,Cadeira,Móveis,2,449.58,pendente,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+11222,1690,2025-02-23,Fone de ouvido,Telefonia,5,285.13,pendente,Pedro Lucas Barros,antony11example.org,900.971.919-73,Vieira do Galho,MT,email: e-mail inválido
+11237,1442,2025-03-07,Carregador,Telefonia,3,98.49,cancelado,Isaque da Mota,yago37example.com,145.758.185-00,da Cunha da Mata,AL,email: e-mail inválido
+11241,1728,2025-06-15,Carregador,Telefonia,1,86.43, PENDENTE ,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+11266,210,2025-05-02,Geladeira,Eletrodomésticos,4,3414.97,aprovado,Pedro Garcia,joao-vitorsousaexample.org,498.577.355-76,Brito da Serra,PR,email: e-mail inválido
+11301,174,02/04/2025,Fone de ouvido,Telefonia,2,241.82, APROVADO ,Dra. Allana Caldeira,cjesusexample.net,968.564.388-18,Farias de Novais,PI,email: e-mail inválido
+11320,886,2025-10-26,Notebook,Informática,,3528.75,aprovado,Isabelly Sá,valentimda-mota@example.net,882.566.510-59,Montenegro das Pedras,PB,quantidade: valor não positivo
+11323,832,2025-11-29,Box de livros,Livros,1,199.16,aprovado,Carolina Abreu,josefonsecaexample.com,070.398.494-29,Carvalho,TO,email: e-mail inválido
+11325,1998,2025-02-21,Cadeira,Móveis,-1,513.12,aprovado,Sr. Arthur Miguel Gomes,rafaelasilveira@example.org,159.331.577-59,Sá,RN,quantidade: valor não positivo
+11330,1073,2025-05-31,Liquidificador,Eletrodomésticos,0,156.15,aprovado,Ágatha da Costa,pintolivia@example.org,808.431.039-90,Rodrigues de Montenegro,DF,quantidade: valor não positivo
+11353,315,2025-02-27,Liquidificador,Eletrodomésticos,-1,163.59,cancelado,João Lucas Ribeiro,bryansilveiraexample.com,320.986.838-71,da Costa,SE,email: e-mail inválido; quantidade: valor não positivo
+11354,1242,2025-01-08,Mouse,Informática,1,77.27,aprovado,Sra. Catarina Freitas,mfernandesexample.net,621.227.514-95,Almeida Alegre,MS,email: e-mail inválido
+11387,1352,2025-06-23,Box de livros,Livros,4,205.64,aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+11389,1547,2025-05-28,Notebook,Informática,3,3530.98,aprovado,Rodrigo Mendes,josue30example.com,181.452.824-54,Machado de Goiás,AP,email: e-mail inválido
+11398,2284,2025-11-17,Liquidificador,Eletrodomésticos,4,178.18, APROVADO ,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+11407,2018,2025-10-15,Livro,Livros,3,"R$ 60,49",aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+11415,1186,2025-11-20,Liquidificador,Eletrodomésticos,5,184.50,pendente,Srta. Emanuella Nascimento,isadora72example.net,119.610.427-11,Pastor,TO,email: e-mail inválido
+11445,1971,2025-09-17,Geladeira,Eletrodomésticos,4,"R$ 3.534,58",aprovado,Ana Júlia Rezende,gcorreiaexample.net,883.515.696-31,da Paz de Rocha,RR,email: e-mail inválido
+11447,1673,22/06/2025,Liquidificador,Eletrodomésticos,4,185.76,aprovado,Sr. Thiago Gonçalves,lucca67example.org,050.693.609-06,Fonseca,SP,email: e-mail inválido
+11450,1280,2025-10-17,Sofá,Móveis,0,2578.44,aprovado,Heloísa Fonseca,jfonseca@example.org,939.627.897-15,Casa Grande,MG,quantidade: valor não positivo
+11473,2020,2025-01-31,Liquidificador,Eletrodomésticos,4,177.94, PENDENTE ,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+11481,1164,2025-06-05,Teclado,Informática,5,134.17,aprovado,Lavínia Carvalho,jose-miguel78example.com,040.087.216-14,Cunha de Rocha,DF,email: e-mail inválido
+11510,185,2025-10-22,Sofá,Móveis,1,"R$ 2.436,28",aprovado,Evelyn Duarte,britolucas-gabrielexample.net,262.682.887-42,Ramos de Minas,PI,email: e-mail inválido
+11525,1308,2025-04-24,Smartphone,Telefonia,1,2479.72,aprovado,Ana Vitória da Mata,melissa19example.net,014.684.163-83,Aparecida,PB,email: e-mail inválido
+11613,1400,2025-04-01,Cadeira,Móveis,-1,511.82,aprovado,Heloísa Macedo,wvieira@example.com,631.639.834-48,Vieira,SC,quantidade: valor não positivo
+11619,531,2025-11-08,Livro,Livros,-1,63.89,aprovado,Davi Miguel Moraes,qlima@example.com,153.343.558-80,Cavalcante,MT,quantidade: valor não positivo
+11632,1352,2025-05-12,Liquidificador,Eletrodomésticos,3,"R$ 168,87",aprovado,Ana Laura Farias,pintoluiz-felipeexample.com,098.670.300-10,Correia de Novais,AL,email: e-mail inválido
+11633,901,16/08/2025,Geladeira,Eletrodomésticos,4,4105.60,aprovado,Vitor Hugo Costa,amandada-rochaexample.com,845.904.803-95,Vargas do Galho,PB,email: e-mail inválido
+11643,1623,2025-07-13,Sofá,Móveis,,2827.78,aprovado,Ravi Lucca Fernandes,cavalcantealana@example.org,554.374.359-91,Pastor,ES,quantidade: valor não positivo
+11692,2366,21/08/2025,Livro,Livros,5,"R$ 67,35",aprovado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+11697,175,2025-08-16,Box de livros,Livros,1,181.39,aprovado,Olívia Silva,marcela11example.net,892.570.117-04,Caldeira Paulista,ES,email: e-mail inválido
+11723,180,2025-11-25,Box de livros,Livros,0,224.54,cancelado,  JOÃO PEDRO RODRIGUES ,joao-vitor04@example.org,818.787.527-58,Sales do Norte,SP,quantidade: valor não positivo
+11728,139,2025-03-24,Teclado,Informática,0,152.59,aprovado,Liz Santos,cunhabeatriz@example.org,302.819.855-02,Martins,AP,quantidade: valor não positivo
+11741,1996,2025-11-16,Fone de ouvido,Telefonia,-1,278.45,aprovado,Ana Vitória Cavalcanti,pietroribeiro@example.net,787.472.216-74,Cassiano da Serra,MG,quantidade: valor não positivo
+11745,185,2025-10-01,Geladeira,Eletrodomésticos,1,3250.70,aprovado,Evelyn Duarte,britolucas-gabrielexample.net,262.682.887-42,Ramos de Minas,PI,email: e-mail inválido
+11775,1690,2025-07-21,Box de livros,Livros,2,172.03,aprovado,Pedro Lucas Barros,antony11example.org,900.971.919-73,Vieira do Galho,MT,email: e-mail inválido
+11816,1289,2025-02-03,Geladeira,Eletrodomésticos,,3871.05,pendente,Srta. Manuela Cavalcante,avieira@example.org,775.532.089-81,Costa,CE,quantidade: valor não positivo
+11828,1597,2025-02-04,Monitor,Informática,,1025.77,aprovado,Maria Luiza Vasconcelos,bruno31@example.com,691.962.313-78,das Neves do Oeste,PR,quantidade: valor não positivo
+11893,213,2025-01-18,Teclado,Informática,0,142.50,aprovado,Júlia Macedo,raquel76example.org,227.723.094-44,Alves,CE,email: e-mail inválido; quantidade: valor não positivo
+11895,1655,2025-10-06,Livro,Livros,0,56.61,aprovado,Maria Sophia Campos,jcavalcante@example.net,224.212.369-67,Moura da Mata,MA,quantidade: valor não positivo
+11912,485,2025-07-02,Mouse,Informática,2,75.56,aprovado,Sra. Catarina Câmara,ana-juliapiresexample.com,610.610.248-14,Gonçalves de Araújo,SC,email: e-mail inválido
+11960,44,2025-07-24,Smartphone,Telefonia,-1,2398.48,pendente,Laura Rocha,diogomacedo@example.com,643.981.332-32,Almeida das Flores,RJ,quantidade: valor não positivo
+11979,1728,2025-11-20,Box de livros,Livros,4,173.81,aprovado,Mariane Gonçalves,olimaexample.com,422.283.441-68,Ferreira,CE,email: e-mail inválido
+11985,1690,2025-12-22,Smartphone,Telefonia,4,1884.66,aprovado,Pedro Lucas Barros,antony11example.org,900.971.919-73,Vieira do Galho,MT,email: e-mail inválido
+11992,2145,2025-07-29,Liquidificador,Eletrodomésticos,1,193.56,cancelado,,,,,,nome_cliente: campo vazio; email: e-mail inválido; uf: UF inválida
+8758,1883,28/04/2025,Notebook,Informática,5,3564.61,aprovado,Igor Barbosa,tnogueira@example.com,785.169.472-89,Brito,RR,pedido duplicado
+10505,645,2025-06-10,Teclado,Informática,5,147.98,cancelado,Eloah Gonçalves,kevinnascimento@example.org,233.872.183-70,Machado do Sul,RS,pedido duplicado
+11116,276,2025-09-19,Liquidificador,Eletrodomésticos,2,161.25,aprovado,Calebe Marques,davi-lucascaldeira@example.org,023.874.165-62,Vieira do Oeste,PR,pedido duplicado
+1445,1984,2025-06-28,Carregador,Telefonia,1,94.76,aprovado,Antonella Vieira,isaacrezende@example.net,773.502.404-57,da Paz Paulista,AP,pedido duplicado
+4849,827,2025-07-21,Smartphone,Telefonia,1,1983.53,pendente,Juliana Vargas,haparecida@example.net,745.215.561-08,Viana de Albuquerque,AC,pedido duplicado
+11347,669,2025-05-06,Teclado,Informática,1,159.43,aprovado,José Miguel Pereira,da-cunhajosue@example.com,082.495.854-37,Aragão das Pedras,to,pedido duplicado
+6860,1170,2025-04-14,Micro-ondas,Eletrodomésticos,3,723.85,aprovado,Sra. Carolina da Rocha,aparecidabernardo@example.net,030.377.355-38,da Mota do Oeste,SC,pedido duplicado
+4178,946,2025-04-08,Notebook,Informática,4,3223.36,aprovado,Theodoro Teixeira,montenegromarina@example.org,792.247.480-66,Pereira,PI,pedido duplicado
+4033,907,2025-12-05,Mouse,Informática,3,91.64,aprovado,Emanuelly Nunes,omacedo@example.net,373.493.375-74,Cunha,PR,pedido duplicado
+312,1665,04/04/2025,Teclado,Informática,1,165.62, APROVADO ,Maria Cecília Barros,tpinto@example.com,205.562.120-37,Pacheco do Oeste,PA,pedido duplicado
+156,700,2025-03-18,Liquidificador,Eletrodomésticos,2,204.22,aprovado,Sr. Theodoro Vargas,hmoraes@example.com,301.852.098-07,Azevedo,RO,pedido duplicado
+7790,1636,2025-03-16,Carregador,Telefonia,4,83.88,aprovado,Maria Helena Gomes,da-rochaana-vitoria@example.com,006.736.476-41,Sá de Guerra,PI,pedido duplicado
+10241,827,2025-05-17,Sofá,Móveis,4,2296.75,cancelado,Juliana Vargas,haparecida@example.net,745.215.561-08,Viana de Albuquerque,AC,pedido duplicado
+2903,223,2025-01-07,Livro,Livros,2,54.81,cancelado,Daniela Machado,vinicius85@example.com,310.872.765-60,Correia do Galho,AC,pedido duplicado
+2742,1011,2025-06-01,Micro-ondas,Eletrodomésticos,2,617.37,aprovado,Ana Carolina Duarte,zda-mota@example.org,441.277.303-58,Cavalcanti de Costa,RO,pedido duplicado
+1417,883,2025-01-23,Box de livros,Livros,2,214.08,aprovado,Manuella Lima,da-cunhabianca@example.org,321.532.414-80,Camargo,AC,pedido duplicado
+5791,226,2025-04-08,Micro-ondas,Eletrodomésticos,2,617.16,aprovado,Breno Cunha,britoravi@example.net,659.557.756-92,Caldeira da Serra,MG,pedido duplicado
+10934,400,2025-09-29,Notebook,Informática,1,3965.45,aprovado,Ryan Guerra,ferreiraliz@example.com,367.887.704-41,da Rosa,RO,pedido duplicado
+3817,1661,2025-08-16,Teclado,Informática,4,140.36,cancelado,Sofia Cassiano,ana-julia66@example.com,546.096.241-25,Siqueira do Sul,MG,pedido duplicado
+7574,1656,2025-07-16,Box de livros,Livros,4,188.11,aprovado,Lucas Gabriel da Rocha,msousa@example.com,297.851.793-03,Fogaça Verde,AM,pedido duplicado
+3803,1963,2025-01-01,Mesa,Móveis,2,979.58,aprovado,Dr. Caio Fonseca,raul45@example.com,922.208.650-37,Barbosa,MS,pedido duplicado
+11602,408,2025-08-30,Livro,Livros,1,67.49,aprovado,Luiz Henrique Melo,cauacampos@example.net,964.024.696-45,Vasconcelos de Minas,RS,pedido duplicado
+5379,1496,2025-05-27,Cadeira,Móveis,4,482.29,aprovado,Dra. Valentina Montenegro,meloolivia@example.com,354.249.219-14,Costela,AL,pedido duplicado
+3148,280,2025-02-11,Notebook,Informática,3,3630.16,aprovado,Gustavo Henrique Lopes,bruna97@example.org,174.187.531-52,da Conceição do Campo,AM,pedido duplicado
+1573,185,2025-10-07,Liquidificador,Eletrodomésticos,2,175.76,aprovado,Evelyn Duarte,britolucas-gabrielexample.net,262.682.887-42,Ramos de Minas,PI,pedido duplicado
+5507,355,2025-08-23,Fone de ouvido,Telefonia,3,"R$ 228,67",aprovado,Isabel Almeida,guilherme38@example.net,406.293.975-46,Novais dos Dourados,SE,pedido duplicado
+2936,195,2025-09-24,Cadeira,Móveis,2,395.13,pendente,Théo Ramos,otavio22@example.org,643.164.564-23,Aparecida,MS,pedido duplicado
+9840,208,2025-01-08,Carregador,Telefonia,4,85.86,aprovado,Lara Gonçalves,jose-miguelaragao@example.net,038.741.530-02,Garcia,SE,pedido duplicado
+10954,1955,19/03/2025,Liquidificador,Eletrodomésticos,5,153.86,aprovado,Maria Alice Rios,ana-luiza54@example.net,452.468.786-60,Abreu,ES,pedido duplicado
+5045,12,2025-04-02,Teclado,Informática,2,143.56,aprovado,Rhavi Montenegro,danilomoraes@example.org,621.825.645-60,da Luz do Oeste,CE,pedido duplicado
+11016,1764,2025-04-03,Micro-ondas,Eletrodomésticos,5,602.12,aprovado,Sr. Luiz Otávio Carvalho,haparecida@example.net,654.270.066-80,Marques Alegre,PI,pedido duplicado
+7033,78,2025-08-07,Micro-ondas,Eletrodomésticos,3,740.17,cancelado,Ana Sophia Cardoso,diogo77@example.net,557.158.853-53,Duarte,PE,pedido duplicado
+199,1818,2025-10-25,Smartphone,Telefonia,1,1903.22,aprovado,Heloísa Costa,joliveira@example.org,560.022.562-88,Aragão Alegre,SE,pedido duplicado
+6623,470,2025-02-03,Geladeira,Eletrodomésticos,1,3701.77,aprovado,Vitória da Costa,fribeiro@example.com,222.058.672-37,Barbosa,MT,pedido duplicado
+9491,187,01/02/2025,Notebook,Informática,2,3359.23, APROVADO ,Brayan Fogaça,da-rochaana-julia@example.net,380.127.782-89,da Rosa,AP,pedido duplicado
+8045,121,2025-08-16,Box de livros,Livros,1,222.08,cancelado,Enzo Gabriel Vasconcelos,vnunes@example.com,178.380.759-80,Sousa,PI,pedido duplicado
+11435,816,2025-09-30,Teclado,Informática,4,134.39,aprovado,Maitê Sousa,matteobarbosa@example.org,925.774.979-70,Macedo de Vasconcelos,BA,pedido duplicado
+1122,175,2025-03-15,Teclado,Informática,5,130.39,aprovado,Olívia Silva,marcela11example.net,892.570.117-04,Caldeira Paulista,ES,pedido duplicado
+5128,1048,2025-04-06,Micro-ondas,Eletrodomésticos,3,711.35,aprovado,Ravi Lucca da Rosa,asafe88@example.org,076.495.061-42,Nogueira,SP,pedido duplicado
+4896,1800,2025-07-19,Notebook,Informática,4,3354.36,pendente,Lunna Pinto,beatriz92@example.net,342.690.644-98,Carvalho das Flores,AP,pedido duplicado
+6482,607,2025-07-02,Smartphone,Telefonia,5,2084.57,pendente,Ana Pinto,nascimentoisaque@example.com,159.469.999-23,Viana dos Dourados,MA,pedido duplicado
+1799,1581,2025-01-10,Box de livros,Livros,1,193.39,aprovado,Gael Henrique Rezende,tporto@example.com,058.841.061-65,Sales do Norte,RR,pedido duplicado
+2420,1824,2025-05-15,Teclado,Informática,2,129.24, PENDENTE ,Léo Pimenta,ldiasexample.net,911.759.557-60,Porto do Amparo,PI,pedido duplicado
+4324,133,2025-02-14,Liquidificador,Eletrodomésticos,4,"R$ 171,81",cancelado,Sra. Eloah Freitas,vitor-gabrielsiqueira@example.org,207.504.345-03,Castro Paulista,SP,pedido duplicado
+1597,1526,2025-03-06,Carregador,Telefonia,2,103.43,aprovado,Valentina Ribeiro,fernandescamila@example.net,147.833.741-98,Albuquerque da Mata,AL,pedido duplicado
+153,645,2025-07-16,Box de livros,Livros,4,201.76, APROVADO ,Eloah Gonçalves,kevinnascimento@example.org,233.872.183-70,Machado do Sul,RS,pedido duplicado
+10942,1782,2025-09-26,Smartphone,Telefonia,2,2326.33,aprovado,Lucas Gabriel Cunha,cavalcantimaria@example.org,500.941.127-03,da Mota das Flores,GO,pedido duplicado
+4021,127,2025-12-06,Monitor,Informática,2,1022.37,pendente,Srta. Agatha Cunha,ibarbosa@example.net,068.941.037-98,Caldeira,ES,pedido duplicado
+4581,98,2025-08-30,Mesa,Móveis,1,1028.79,cancelado,Carlos Eduardo Peixoto,machadocalebe@example.org,228.052.873-80,da Costa da Mata,SC,pedido duplicado
+7809,1177,2025-01-16,Monitor,Informática,1,991.72,aprovado,Dra. Alexia Nunes,manuelaramos@example.com,196.856.452-72,Nunes da Prata,AP,pedido duplicado
+2788,617,2025-02-21,Box de livros,Livros,2,194.33,pendente,  STELLA NASCIMENTO ,pintolucca@example.net,960.003.587-33,Nunes,MT,pedido duplicado
+8404,588,2025-01-30,Smartphone,Telefonia,5,2368.15,aprovado,Antony Costa,sara92@example.net,329.531.166-80,Nogueira,PE,pedido duplicado
+184,638,2025-09-12,Cadeira,Móveis,3,448.27,aprovado,Levi Moraes,gomesjuan@example.net,499.703.177-17,Vasconcelos do Norte,MT,pedido duplicado
+10925,1794,2025-03-27,Mesa,Móveis,1,"R$ 860,62",aprovado,João Lucas Brito,thales91@example.org,715.879.868-25,Porto do Amparo,SC,pedido duplicado
+9606,1132,2025-08-18,Monitor,Informática,2,1237.91,aprovado,Sr. Thomas Teixeira,rezendevinicius@example.com,281.005.560-24,Sá,PR,pedido duplicado
+9657,547,2025-05-10,Geladeira,Eletrodomésticos,2,3664.73,aprovado,Maria Clara Camargo,laisnascimento@example.com,395.187.402-32,Mendonça,ro,pedido duplicado
+9779,1703,2025-02-11,Sofá,Móveis,2,2424.08,pendente,Arthur Gabriel Pacheco,kamillymendonca@example.net,748.393.326-73,Costela,SC,pedido duplicado
+631,574,2025-10-14,Monitor,Informática,4,1209.46,aprovado,  HELOÍSA MARQUES ,brenda34@example.com,143.405.950-20,Andrade do Galho,RN,pedido duplicado
+2645,108,2025-06-18,Mesa,Móveis,-1,810.00,aprovado,Ágatha Farias,vsa@example.org,590.483.793-34,Alves Paulista,SE,pedido duplicado
+946,1278,2025-09-22,Cadeira,Móveis,3,460.82,pendente,Maria Luísa Aparecida,daraujo@example.org,202.887.601-82,das Neves de Cavalcante,BA,pedido duplicado
+7569,1798,2025-06-21,Box de livros,Livros,1,170.20,aprovado,Dra. Laura Martins,thales58@example.net,037.725.526-25,Cassiano,MA,pedido duplicado
+3258,1671,05/06/2025,Carregador,Telefonia,5,87.60,aprovado,Hadassa Cavalcanti,dom83@example.org,141.188.014-50,Silveira da Mata,RO,pedido duplicado
+7733,1210,2025-10-25,Fone de ouvido,Telefonia,2,287.41,aprovado,Milena Cavalcante,oliviacastro@example.com,054.594.083-42,Moura de Pimenta,PR,pedido duplicado
+1181,378,2025-08-03,Mouse,Informática,1,86.38,aprovado,Larissa Costela,anaribeiro@example.net,518.411.540-40,Cardoso,AP,pedido duplicado
+11395,477,2025-06-28,Cadeira,Móveis,5,"R$ 412,63",aprovado,Calebe Brito,bruna77@example.net,430.378.789-24,Camargo de da Mata,MS,pedido duplicado
+2757,1047,2025-12-08,Mesa,Móveis,2,891.59,aprovado,Dra. Alícia Ribeiro,inascimento@example.org,639.367.222-69,Cardoso do Oeste,BA,pedido duplicado
+8916,1253,2025-02-25,Liquidificador,Eletrodomésticos,1,168.27,aprovado,Sr. Davi Miguel Ribeiro,marina22@example.net,210.648.567-05,Correia da Prata,RS,pedido duplicado
+4578,1469,2025-05-22,Liquidificador,Eletrodomésticos,5,173.22, APROVADO ,Manuella Borges,luisanogueira@example.com,595.242.208-06,Pinto do Oeste,SC,pedido duplicado
+9814,980,2025-06-27,Livro,Livros,1,60.35,cancelado,Alícia Gomes,rrodrigues@example.com,159.969.900-16,Jesus,AP,pedido duplicado
+4010,1084,2025-11-11,Geladeira,Eletrodomésticos,1,3301.84,aprovado,Ravy Rocha,andradeliz@example.com,646.589.570-60,Leão de Monteiro,TO,pedido duplicado
+7443,635,2025-12-26,Liquidificador,Eletrodomésticos,5,158.87,aprovado,Kevin Novaes,rafael37@example.net,919.090.342-07,Moreira,SC,pedido duplicado
+1954,843,2025-03-12,Cadeira,Móveis,2,436.66,aprovado,Beatriz Teixeira,msantos@example.org,975.302.700-10,da Paz do Oeste,PB,pedido duplicado
+7494,410,2025-01-31,Notebook,Informática,1,3370.95,aprovado,  CARLOS EDUARDO DUARTE ,silvastephany@example.org,558.455.771-44,Ribeiro,MG,pedido duplicado
+7120,1025,2025-09-11,Box de livros,Livros,4,171.97,aprovado,Vitor Gabriel Rodrigues,erickrocha@example.org,602.764.031-69,Nascimento dos Dourados,MT,pedido duplicado
+3084,76,2025-05-24,Geladeira,Eletrodomésticos,2,3941.77,pendente,João Pedro Sales,hcosta@example.org,406.833.058-16,Silva,AP,pedido duplicado
+8628,536,2025-08-24,Notebook,Informática,4,3047.40,aprovado,Sra. Antonella Cavalcanti,raparecida@example.net,178.023.356-63,Borges de Camargo,DF,pedido duplicado
+3097,246,2025-09-11,Cadeira,Móveis,2,"R$ 400,19",aprovado,Rafael Souza,brayan14@example.com,452.162.556-80,Caldeira,MS,pedido duplicado
+4024,1771,10/08/2025,Smartphone,Telefonia,5,2157.74,cancelado,Benjamim Siqueira,xdas-neves@example.org,147.156.371-54,Souza,PB,pedido duplicado
+3754,1291,2025-06-30,Geladeira,Eletrodomésticos,5,3318.97,aprovado,Dom Nogueira,marcos-viniciusborges@example.net,545.937.609-25,Mendonça,MT,pedido duplicado
+6279,1661,13/03/2025,Liquidificador,Eletrodomésticos,4,174.26,cancelado,Sofia Cassiano,ana-julia66@example.com,546.096.241-25,Siqueira do Sul,MG,pedido duplicado
+9065,1194,2025-09-07,Cadeira,Móveis,4,472.60,aprovado,Vinícius Novais,das-nevesmilena@example.com,116.220.657-86,Caldeira,AP,pedido duplicado
+3927,462,2025-08-24,Mouse,Informática,4,70.89,aprovado,Ísis Abreu,rebecasousa@example.com,557.238.010-58,da Mata,AM,pedido duplicado
+9548,1192,2025-10-01,Monitor,Informática,5,1213.93,pendente,Erick Sá,galves@example.com,415.942.640-90,Pinto,PE,pedido duplicado
+4591,211,2025-06-05,Geladeira,Eletrodomésticos,2,"R$ 3.459,98",aprovado,Renan Pires,machadobruna@example.com,920.189.156-30,Vasconcelos,MS,pedido duplicado
+2533,1909,2025-06-12,Micro-ondas,Eletrodomésticos,4,629.74,cancelado,Kaique Leão,bruno31@example.org,992.950.018-93,Nunes,PI,pedido duplicado
+9538,5,2025-03-04,Teclado,Informática,3,"R$ 128,35",cancelado,Maria Liz Fonseca,joao-guilhermemoraes@example.com,116.535.425-00,Rodrigues,AP,pedido duplicado
+1146,2454,2025-12-23,Livro,Livros,3,51.81,aprovado,,,,,,pedido duplicado
+8613,86,2025-08-08,Box de livros,Livros,3,220.60,aprovado,Eloá Moura,rcasa-grande@example.org,144.425.648-33,Santos,AL,pedido duplicado
+496,1189,2025-04-11,Teclado,Informática,4,158.75,aprovado,João Guilherme Cavalcante,lfogaca@example.com,469.836.545-79,Ferreira da Mata,TO,pedido duplicado
+6859,1355,2025-03-06,Cadeira,Móveis,5,502.29,aprovado,Bruno Moura,hda-paz@example.com,678.147.642-46,Dias,MG,pedido duplicado
+877,989,23/12/2025,Teclado,Informática,3,"R$ 149,55",aprovado,Sra. Maria Eduarda Vasconcelos,valentimabreu@example.com,961.240.954-40,Vasconcelos do Sul,SE,pedido duplicado
+4248,750,2025-09-13,Monitor,Informática,3,961.63,aprovado,Ana Julia Castro,vargasvinicius@example.org,291.401.939-42,Ferreira,MG,pedido duplicado
+4161,1610,2025-02-09,Livro,Livros,1,65.17,pendente,Davi Lucca Fogaça,alanasantos@example.net,272.372.320-88,Albuquerque das Flores,PR,pedido duplicado
+9455,1943,2025-10-22,Geladeira,Eletrodomésticos,2,3540.26,aprovado,Raul Alves,pereiravitoria@example.org,640.631.568-50,Correia das Flores,MA,pedido duplicado
+11071,1288,2025-02-22,Cadeira,Móveis,5,457.63,aprovado,Ana Júlia Campos,sousaevelyn@example.net,913.941.990-82,Porto,RJ,pedido duplicado
+10664,547,27/03/2025,Livro,Livros,5,52.46,aprovado,Maria Clara Camargo,laisnascimento@example.com,395.187.402-32,Mendonça,ro,pedido duplicado
+8345,858,2025-09-05,Notebook,Informática,3,3819.45,cancelado,Dr. Matteo Marques,gomesravi-lucca@example.net,533.327.264-63,Gonçalves do Oeste,MG,pedido duplicado
+10758,194,2025-11-27,Notebook,Informática,4,2999.75,pendente,Emanuella Garcia,lfonseca@example.net,395.384.465-26,Macedo,TO,pedido duplicado
+2407,1076,2025-03-25,Sofá,Móveis,2,2131.18,pendente,Dr. Asafe Siqueira,machadoasafe@example.org,291.260.067-74,Alves,PA,pedido duplicado
+5708,165,2025-06-25,Geladeira,Eletrodomésticos,2,4107.23,pendente,Sra. Alice Duarte,arthur-miguelrocha@example.org,631.351.822-58,Lopes Grande,RS,pedido duplicado
+11887,1001,2025-08-21,Sofá,Móveis,1,2355.91,aprovado,Luara Pimenta,danielcampos@example.org,045.200.172-20,Nunes,ES,pedido duplicado
+9863,1628,2025-09-10,Notebook,Informática,5,3281.98,aprovado,Asafe Mendes,heloisaferreira@example.org,359.891.097-50,Rios,SE,pedido duplicado
+5825,1589,2025-07-18,Geladeira,Eletrodomésticos,4,3735.63,aprovado,Ísis Camargo,pietrabarros@example.com,773.867.831-32,Barbosa,AP,pedido duplicado
+11982,1026,2025-06-19,Sofá,Móveis,5,2168.11,aprovado,Dr. Vinícius Castro,ravi88@example.net,867.680.714-08,Gomes,SP,pedido duplicado
+6435,470,2025-05-29,Notebook,Informática,5,3305.38,cancelado,Vitória da Costa,fribeiro@example.com,222.058.672-37,Barbosa,MT,pedido duplicado
+4195,19,2025-03-05,Monitor,Informática,1,"R$ 1.233,25",cancelado,Luísa Pinto,josue48@example.com,651.637.154-70,da Rosa,RO,pedido duplicado
+960,978,2025-09-08,Liquidificador,Eletrodomésticos,1,186.30,pendente,Maria Isis da Cunha,xmendonca@example.org,808.519.120-28,Viana da Praia,PI,pedido duplicado
+5725,1535,2025-01-28,Mesa,Móveis,4,927.94,pendente,Larissa Aragão,pimentamateus@example.net,252.510.625-32,Moreira de Cavalcante,RO,pedido duplicado
+2988,83,02/01/2025,Box de livros,Livros,5,189.60,cancelado,Pedro Carvalho,emanuelly65@example.org,150.572.961-08,Gonçalves,MG,pedido duplicado
+4130,1960,2025-12-17,Monitor,Informática,2,"R$ 1.224,95",aprovado,Lara da Rocha,rafael32@example.net,449.462.728-36,Marques de Cardoso,RR,pedido duplicado
+4116,552,2025-01-03,Liquidificador,Eletrodomésticos,1,205.19,aprovado,Antony Santos,pedro-miguel19@example.com,563.390.334-07,Souza de Monteiro,SC,pedido duplicado
+10130,1270,2025-06-07,Sofá,Móveis,2,2165.01,aprovado,Valentim Vasconcelos,maria-laura47@example.com,384.336.676-45,Câmara das Pedras,PA,pedido duplicado
+8373,839,2025-01-26,Smartphone,Telefonia,1,2064.45,pendente,Letícia Guerra,valentinaaragao@example.com,973.430.915-30,Peixoto,MT,pedido duplicado
+10109,90,2025-02-06,Mesa,Móveis,2,982.19,pendente,Pietra Rezende,aliciaduarte@example.com,627.809.489-49,Gonçalves,RS,pedido duplicado
+8360,192,11/11/2025,Fone de ouvido,Telefonia,3,269.40,pendente,Luiz Otávio Gonçalves,amandacarvalho@example.com,302.996.711-51,Sousa,PE,pedido duplicado
+4521,105,2025-03-20,Box de livros,Livros,4,179.76,aprovado,Vitor Gabriel da Paz,montenegrolorena@example.org,262.370.942-45,da Rosa,AM,pedido duplicado
+551,1458,2025-01-08,Carregador,Telefonia,2,"R$ 87,97", APROVADO ,João Felipe Costa,ravi-luccateixeira@example.org,582.237.034-91,da Mata,RO,pedido duplicado
+1638,1646,2025-03-06,Cadeira,Móveis,1,405.25,aprovado,Matheus Cardoso,rodrigo81@example.com,438.780.211-19,Moura da Mata,AC,pedido duplicado
+7175,1247,2025-07-31,Monitor,Informática,1,952.82,aprovado,Marcos Vinicius Marques,luiz-henrique38@example.org,590.877.990-39,Gomes do Oeste,AM,pedido duplicado
+11279,1650,2025-07-09,Box de livros,Livros,5,171.44, APROVADO ,Luiz Felipe Araújo,costelathomas@example.org,448.568.588-82,Correia de Cunha,RS,pedido duplicado

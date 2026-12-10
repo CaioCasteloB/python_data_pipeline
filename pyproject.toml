@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeline-vendas"
+version = "0.1.0"
+description = "Pipeline de dados (extração, transformação e carga) em Python - UNIFOR"
+requires-python = ">=3.10"
+dependencies = ["faker>=40"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "pre-commit"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["tasks", "utils", "validadores"]
+py-modules = ["config", "excecoes", "task", "pipeline", "main", "gerar_dados"]
+
+[tool.ruff]
+line-length = 88
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

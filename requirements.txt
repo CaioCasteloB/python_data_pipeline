@@ -1,0 +1,7 @@
+# Execução da pipeline
+faker>=40
+
+# Desenvolvimento (testes e qualidade de código)
+pytest>=8
+ruff>=0.5
+pre-commit>=3
