@@ -3,6 +3,7 @@
 Projeto final da disciplina **Linguagens de Programação para Engenharia de Dados**
 Curso: Pós-graduação em Engenharia de Dados
 Instituição: UNIFOR
+Aluno: Caio Viana
 Professor: Alex Lima
 
 Pipeline ETL em Python que gera uma base sintética de pedidos e clientes com
