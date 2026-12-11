@@ -1,5 +1,3 @@
-"""Tarefa de carga: agrega data/stage.csv na camada analítica data/output.csv."""
-
 from config import ARQ_OUTPUT, ARQ_STAGE
 from excecoes import ErroCarga
 from task import Task
@@ -17,10 +15,6 @@ COLUNAS_OUTPUT = [
 
 
 class Carregar(Task):
-    """Considera apenas pedidos aprovados e calcula, por mês, UF e categoria:
-    quantidade de pedidos, itens vendidos, receita total e ticket médio.
-    """
-
     def __init__(self, arq_entrada: str = ARQ_STAGE, arq_saida: str = ARQ_OUTPUT):
         super().__init__("Carregar")
         self.arq_entrada = arq_entrada

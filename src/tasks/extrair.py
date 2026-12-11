@@ -1,5 +1,3 @@
-"""Tarefa de extração: lê as fontes brutas e consolida em data/input.csv."""
-
 from config import ARQ_CLIENTES, ARQ_INPUT, ARQ_PEDIDOS, MIN_REGISTROS_EXTRACAO
 from excecoes import ErroExtracao
 from task import Task
@@ -34,10 +32,6 @@ COLUNAS_INPUT = [
 
 
 class Extrair(Task):
-    """Lê clientes (JSON) e pedidos (CSV), confere o schema e o volume mínimo,
-    e grava os pedidos enriquecidos com os dados do cliente, ainda sem limpeza.
-    """
-
     def __init__(
         self,
         arq_clientes: str = ARQ_CLIENTES,
@@ -79,7 +73,7 @@ class Extrair(Task):
                 f"Foram extraídos {total} registros; o mínimo é {self.minimo_registros}."
             )
 
-        # Índice de clientes por id (mantém a primeira ocorrência)
+        # se o cliente estiver duplicado, fica a primeira ocorrência
         indice_clientes = {}
         for cliente in clientes:
             indice_clientes.setdefault(str(cliente["id_cliente"]), cliente)

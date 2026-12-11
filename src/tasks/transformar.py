@@ -1,5 +1,3 @@
-"""Tarefa de transformação: limpa, valida e enriquece data/input.csv."""
-
 import re
 
 from config import ARQ_INPUT, ARQ_REJEITADOS, ARQ_STAGE
@@ -33,16 +31,11 @@ COLUNAS_STAGE = [
 ]
 
 
-# ---------- Funções de limpeza (testadas isoladamente em tests/) ----------
-
-
 def normalizar_texto(texto: str) -> str:
-    """Remove espaços nas pontas e espaços repetidos no meio."""
     return " ".join(texto.split())
 
 
 def normalizar_data(texto: str) -> str:
-    """Converte 'DD/MM/AAAA' em 'AAAA-MM-DD'. Outros formatos ficam como estão."""
     texto = texto.strip()
     encontrado = re.match(r"^(\d{2})/(\d{2})/(\d{4})$", texto)
     if encontrado:
@@ -52,10 +45,6 @@ def normalizar_data(texto: str) -> str:
 
 
 def normalizar_preco(texto: str) -> float:
-    """Converte '1234.56', 'R$ 1.234,56' ou '1234,56' em float.
-
-    Lança ValueError quando o texto não representa um número.
-    """
     limpo = re.sub(r"[R$\s]", "", texto)
     if "," in limpo:
         limpo = limpo.replace(".", "").replace(",", ".")
@@ -70,18 +59,10 @@ def converter_inteiro(texto: str) -> int | None:
 
 
 def mascarar_cpf(cpf: str) -> str:
-    """'123.456.789-00' -> '***.***.***-00'"""
     return re.sub(r"\d{3}\.\d{3}\.\d{3}", "***.***.***", cpf)
 
 
-# ------------------------------- Tarefa -----------------------------------
-
-
 class Transformar(Task):
-    """Limpa e valida os pedidos. Válidos vão para stage.csv e inválidos para
-    rejeitados.csv, com o motivo da rejeição.
-    """
-
     def __init__(
         self,
         arq_entrada: str = ARQ_INPUT,
@@ -99,7 +80,6 @@ class Transformar(Task):
         self.validador_positivo = ValidadorPositivo()
 
     def _tratar(self, registro: dict) -> tuple[dict, list[str]]:
-        """Devolve o registro limpo e a lista de problemas encontrados."""
         quantidade = converter_inteiro(registro["quantidade"])
         try:
             preco = normalizar_preco(registro["preco_unitario"])

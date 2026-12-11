@@ -1,9 +1,3 @@
-"""Leitura e escrita de arquivos.
-
-Padrão Strategy: cada formato tem seu leitor, todos com o método ``ler``.
-Padrão Factory: ``FabricaLeitores.criar`` escolhe o leitor pela extensão.
-"""
-
 import csv
 import json
 import os
@@ -11,8 +5,6 @@ from abc import ABC, abstractmethod
 
 
 class Leitor(ABC):
-    """Estratégia abstrata de leitura: devolve uma lista de dicionários."""
-
     @abstractmethod
     def ler(self, caminho: str) -> list[dict]:
         pass
@@ -34,8 +26,6 @@ class LeitorJSON(Leitor):
 
 
 class FabricaLeitores:
-    """Centraliza a criação dos leitores a partir da extensão do arquivo."""
-
     _leitores = {".csv": LeitorCSV, ".json": LeitorJSON}
 
     @staticmethod
@@ -47,7 +37,6 @@ class FabricaLeitores:
 
 
 def escrever_csv(caminho: str, registros: list[dict], colunas: list[str]) -> None:
-    """Grava uma lista de dicionários em CSV, criando a pasta se necessário."""
     os.makedirs(os.path.dirname(caminho), exist_ok=True)
     with open(caminho, "w", encoding="utf-8", newline="") as arquivo:
         escritor = csv.DictWriter(arquivo, fieldnames=colunas)

@@ -1,8 +1,3 @@
-"""Executável principal da pipeline.
-
-Uso: python src/main.py
-"""
-
 import sys
 
 from pipeline import Pipeline

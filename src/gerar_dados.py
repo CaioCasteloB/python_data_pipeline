@@ -1,16 +1,3 @@
-"""Gera os dados sintéticos de entrada com a biblioteca Faker.
-
-Cria duas fontes em formatos diferentes:
-- data/raw/clientes.json  (cadastro de clientes)
-- data/raw/pedidos.csv    (pedidos de um e-commerce)
-
-Alguns registros recebem "sujeira" de propósito (e-mails inválidos, datas e
-preços em formatos diferentes, quantidades vazias, duplicatas...), para que a
-etapa de transformação tenha o que tratar.
-
-Uso: python src/gerar_dados.py
-"""
-
 import json
 import os
 from datetime import date
@@ -26,7 +13,6 @@ from config import (
 )
 from utils.arquivos import escrever_csv
 
-# produto: (categoria, preço base)
 PRODUTOS = {
     "Notebook": ("Informática", 3500.00),
     "Monitor": ("Informática", 1100.00),
@@ -45,7 +31,7 @@ PRODUTOS = {
     "Livro": ("Livros", 60.00),
 }
 
-# Lista com repetições = pesos: 70% aprovado, 20% pendente, 10% cancelado
+# 70% aprovado, 20% pendente, 10% cancelado
 STATUS = ["aprovado"] * 7 + ["pendente"] * 2 + ["cancelado"]
 
 COLUNAS_PEDIDOS = [
@@ -61,12 +47,10 @@ COLUNAS_PEDIDOS = [
 
 
 def chance(fake: Faker, percentual: int) -> bool:
-    """Retorna True em aproximadamente ``percentual``% das chamadas."""
     return fake.random_int(1, 100) <= percentual
 
 
 def formatar_preco_br(valor: float) -> str:
-    """3500.5 -> 'R$ 3.500,50'"""
     texto = f"{valor:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
     return f"R$ {texto}"
 
@@ -78,10 +62,11 @@ def gerar_clientes(fake: Faker, quantidade: int) -> list[dict]:
         email = fake.email()
         uf = fake.estado_sigla()
 
+        # erros propositais para tratar na transformação
         if chance(fake, 3):
-            email = email.replace("@", "")  # e-mail inválido
+            email = email.replace("@", "")
         if chance(fake, 5):
-            nome = f"  {nome.upper()} "  # espaços e caixa alta
+            nome = f"  {nome.upper()} "
         if chance(fake, 3):
             uf = uf.lower()
 
@@ -99,7 +84,7 @@ def gerar_clientes(fake: Faker, quantidade: int) -> list[dict]:
             }
         )
 
-    # ~1% de clientes duplicados
+    # duplica alguns clientes
     duplicados = fake.random_elements(clientes, length=quantidade // 100, unique=True)
     return clientes + [dict(cliente) for cliente in duplicados]
 
@@ -118,14 +103,15 @@ def gerar_pedidos(fake: Faker, quantidade: int, qtd_clientes: int) -> list[dict]
         id_cliente = fake.random_int(1, qtd_clientes)
         status = fake.random_element(STATUS)
 
+        # erros propositais para tratar na transformação
         if chance(fake, 10):
-            data_texto = data.strftime("%d/%m/%Y")  # formato brasileiro
+            data_texto = data.strftime("%d/%m/%Y")
         if chance(fake, 10):
-            preco_texto = formatar_preco_br(preco)  # 'R$ 1.234,56'
+            preco_texto = formatar_preco_br(preco)
         if chance(fake, 2):
             quantidade_texto = fake.random_element(["", "0", "-1"])
         if chance(fake, 1):
-            id_cliente = qtd_clientes + fake.random_int(1, 500)  # cliente inexistente
+            id_cliente = qtd_clientes + fake.random_int(1, 500)
         if chance(fake, 5):
             status = f" {status.upper()} "
 
@@ -142,7 +128,7 @@ def gerar_pedidos(fake: Faker, quantidade: int, qtd_clientes: int) -> list[dict]
             }
         )
 
-    # ~1% de pedidos duplicados
+    # duplica alguns pedidos
     duplicados = fake.random_elements(pedidos, length=quantidade // 100, unique=True)
     return pedidos + [dict(pedido) for pedido in duplicados]
 
@@ -163,6 +149,7 @@ def main() -> None:
     print(f"{len(clientes)} clientes gravados em {ARQ_CLIENTES}")
     print(f"{len(pedidos)} pedidos gravados em {ARQ_PEDIDOS}")
     print(f"Total de registros: {len(clientes) + len(pedidos)}")
+    print(f"Semente utilizada: {SEMENTE}")
 
 
 if __name__ == "__main__":

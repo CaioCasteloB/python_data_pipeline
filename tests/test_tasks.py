@@ -1,5 +1,3 @@
-"""Testes de integração das tarefas com arquivos pequenos em pasta temporária."""
-
 import json
 
 import pytest
@@ -20,20 +18,17 @@ COLUNAS_PEDIDOS = [
     "quantidade", "preco_unitario", "status",
 ]  # fmt: skip
 
+# válido, duplicado, e-mail inválido e quantidade zero
 PEDIDOS = [
-    # válido, com data e preço em formato brasileiro
     {"id_pedido": "1", "id_cliente": "1", "data_pedido": "14/03/2025",
      "produto": "Mouse", "categoria": "Informática", "quantidade": "2",
      "preco_unitario": "R$ 1.000,50", "status": " APROVADO "},
-    # duplicado
     {"id_pedido": "1", "id_cliente": "1", "data_pedido": "14/03/2025",
      "produto": "Mouse", "categoria": "Informática", "quantidade": "2",
      "preco_unitario": "R$ 1.000,50", "status": " APROVADO "},
-    # e-mail do cliente 2 é inválido
     {"id_pedido": "2", "id_cliente": "2", "data_pedido": "2025-03-15",
      "produto": "Livro", "categoria": "Livros", "quantidade": "1",
      "preco_unitario": "60.00", "status": "aprovado"},
-    # quantidade inválida
     {"id_pedido": "3", "id_cliente": "1", "data_pedido": "2025-03-16",
      "produto": "Livro", "categoria": "Livros", "quantidade": "0",
      "preco_unitario": "60.00", "status": "aprovado"},
@@ -59,7 +54,7 @@ def test_extrair_consolida_fontes(fontes):
 
     assert total == len(PEDIDOS)
     primeiro = LeitorCSV().ler(saida)[0]
-    assert primeiro["nome_cliente"] == "  ANA SOUZA "  # extração não limpa dados
+    assert primeiro["nome_cliente"] == "  ANA SOUZA "
 
 
 def test_extrair_exige_minimo_de_registros(fontes):

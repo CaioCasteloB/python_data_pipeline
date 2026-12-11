@@ -1,5 +1,3 @@
-"""Classe Pipeline: orquestra a execução das tarefas (composição)."""
-
 from excecoes import ErroPipeline
 from task import Task
 
@@ -14,11 +12,6 @@ class Pipeline:
         self.tarefas.append(tarefa)
 
     def executar(self) -> bool:
-        """Executa as tarefas em ordem.
-
-        Se uma tarefa falhar com um erro de domínio, as seguintes não são
-        executadas, pois dependem do arquivo gerado pela anterior.
-        """
         for tarefa in self.tarefas:
             try:
                 tarefa.run()

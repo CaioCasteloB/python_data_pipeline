@@ -1,5 +1,3 @@
-"""Validadores concretos usados na etapa de transformação."""
-
 import re
 
 from .base import Validador
@@ -20,8 +18,6 @@ class ValidadorEmail(Validador):
 
 
 class ValidadorData(Validador):
-    """Aceita datas no formato ISO (AAAA-MM-DD)."""
-
     mensagem = "data inválida"
     padrao = r"^\d{4}-\d{2}-\d{2}$"
 
@@ -30,8 +26,6 @@ class ValidadorData(Validador):
 
 
 class ValidadorPositivo(Validador):
-    """Números maiores que zero. Booleanos não são aceitos como números."""
-
     mensagem = "valor não positivo"
 
     def validar(self, dado) -> bool:

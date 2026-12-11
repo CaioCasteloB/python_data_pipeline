@@ -1,7 +1,9 @@
 # Pipeline de dados: vendas de e-commerce
 
 Projeto final da disciplina **Linguagens de Programação para Engenharia de Dados**
-(Pós-graduação em Engenharia de Dados, UNIFOR, Prof. Ms. Alex Lima).
+Curso: Pós-graduação em Engenharia de Dados
+Instituição: UNIFOR
+Professor: Alex Lima
 
 Pipeline ETL em Python que gera uma base sintética de pedidos e clientes com
 **Faker** e a processa em três etapas encadeadas:
@@ -72,8 +74,10 @@ python src/gerar_dados.py
 python src/main.py
 ```
 
-Os dados brutos já estão versionados em `data/raw/`. O passo 4 recria os
-mesmos arquivos, pois a geração usa uma semente fixa (`SEMENTE = 42` em `config.py`).
+Os dados brutos já estão versionados em `data/raw/` e foram gerados com `SEMENTE = 42`.
+Por padrão, o passo 4 sorteia uma semente nova e gera uma base diferente a cada execução
+(a semente usada aparece no terminal). Para recriar exatamente os arquivos do repositório,
+defina `SEMENTE = 42` em `src/config.py`.
 
 ### Saída esperada no terminal
 
@@ -136,20 +140,6 @@ com o motivo da rejeição.
 categoria, a quantidade de pedidos, os itens vendidos, a receita total e o
 ticket médio. O resultado vai para `output.csv`.
 
-## Conceitos aplicados
-
-| Conceito | Onde |
-|---|---|
-| Classe abstrata (`ABC`, `@abstractmethod`) | `Task`, `Leitor`, `Validador` |
-| Herança e polimorfismo | `Extrair`/`Transformar`/`Carregar` herdam de `Task` e implementam `executar()` |
-| Composição | `Pipeline` contém e orquestra uma lista de `Task` |
-| Hierarquia de exceções | `ErroPipeline` → `ErroExtracao`, `ErroTransformacao`, `ErroCarga` |
-| Decorator | `@registrar_execucao` mede o tempo, imprime o status e grava o log |
-| Strategy | `LeitorCSV` e `LeitorJSON` com a mesma interface `ler()` |
-| Factory | `FabricaLeitores.criar(caminho)` |
-| Pacotes e módulos | `tasks`, `utils` e `validadores` com `__init__.py` e `__all__`; projeto instalável via `pyproject.toml` |
-| Logging em arquivo | `logging.basicConfig` em `utils/logger.py` |
-| Regex | Conversão de datas e preços, máscara de CPF, validação de e-mail |
 
 ## Testes e qualidade de código
 

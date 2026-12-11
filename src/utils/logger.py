@@ -1,5 +1,3 @@
-"""Configuração do log em arquivo e decorator de registro de execução."""
-
 import logging
 import os
 from time import perf_counter
@@ -8,10 +6,6 @@ from config import ARQ_LOG
 
 
 def configurar_logger(arquivo: str = ARQ_LOG) -> None:
-    """Configura o logging para gravar em arquivo no formato exigido.
-
-    Exemplo de linha: ``[2025-06-17 14:32:12] Extrair: OK - 0.002s``
-    """
     os.makedirs(os.path.dirname(arquivo), exist_ok=True)
     logging.basicConfig(
         filename=arquivo,
@@ -24,12 +18,6 @@ def configurar_logger(arquivo: str = ARQ_LOG) -> None:
 
 
 def registrar_execucao(metodo):
-    """Decorator que mede o tempo da tarefa, imprime o status e grava o log.
-
-    Deve decorar um método de uma classe que possua o atributo ``nome``.
-    Em caso de erro, registra FALHA no log e relança a exceção para que a
-    pipeline decida o que fazer.
-    """
 
     def wrapper(tarefa, *args, **kwargs):
         print(f"Executando tarefa: {tarefa.nome}")
